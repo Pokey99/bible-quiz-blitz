@@ -4,10 +4,14 @@ MANUAL REVIEW: Check every footnote question for legibility and understandabilit
 Chapter 19
 
 19:1
-Q. Whom did Saul want Jonathan and all his servants to kill?
+Q. Who spoke to Jonathan and all Saul's servants that they should kill David?
+A. Saul
+Q. Whom did Saul say that Jonathan and all Saul's servants should kill?
 A. David
+Q. Besides Jonathan, to whom did Saul speak that they should kill David?
+A. all Saul's servants
 Q. Whose son was Jonathan?
-A. Saul’s
+A. Saul's
 Q. Who delighted much in David?
 A. Jonathan
 Q. In whom did Jonathan delight much?
@@ -22,10 +26,16 @@ SitQ. Who to whom, “Stay in a secret place and hide yourself.”
 A. Jonathan to David.
 Q. Who sought to kill David?
 A. Saul
+Q. Whom did Saul seek to kill?
+A. David
+Q. What did Jonathan say David should do in the morning?
+A. be on his guard
 Q. When was David to be on his guard?
 A. in the morning
 Q. Where was David to stay and hide himself?
 A. in a secret place
+Q. What did Jonathan say David should do in a secret place?
+A. stay and hide himself
 
 19:3
 SitQ. Who to whom, “And I will go out and stand beside my father in the field where you are, and I will speak to my father about you.”
@@ -33,21 +43,35 @@ A. Jonathan to David.
 SitQ. Who to whom, “And if I learn anything I will tell you.”
 A. Jonathan to David.
 Q. Beside whom would Jonathan stand in the field?
-A. his father
-Q. Where would Jonathan stand beside his father?
+A. Saul
+Q. Where would Jonathan stand beside Saul?
 A. in the field where David was
-Q. Whom would Jonathan tell if he learned anything about Saul's intentions?
+Q. To whom would Jonathan speak about David?
+A. Saul
+Q. About whom would Jonathan speak to Saul?
 A. David
+Q. What did Jonathan say he would do if he learned anything?
+A. tell David
 
 19:4
 SitQ. Who to whom, “Let not the king sin against his servant David, because he has not sinned against you, and because his deeds have brought good to you.”
 A. Jonathan to Saul.
-Q. What relationship did David have to the king whom Jonathan urged not to sin against him?
-A. his servant
+Q. Who spoke well of David to Saul?
+A. Jonathan
+Q. To whom did Jonathan speak well of David?
+A. Saul
+Q. Of whom did Jonathan speak well to Saul?
+A. David
+Q. Whose servant was David?
+A. Saul's
+Q. Against whom did Jonathan say Saul should not sin?
+A. David
+Q. Who had not sinned against Saul?
+A. David
 Q. What had David's deeds brought to Saul?
 A. good
-Q. Why did Jonathan urge Saul not to sin against David?
-A. because he has not sinned against you, and because his deeds have brought good to you
+Q. Why did Jonathan say Saul should not sin against David?
+A. because David had not sinned against Saul, and because David's deeds had brought good to Saul
 
 19:5
 SitQ. Who to whom, “For he took his life in his hand and he struck down the Philistine, and the Lord worked a great salvation for all Israel.”
@@ -58,12 +82,20 @@ SitQ. Who to whom, “Why then will you sin against innocent blood by killing Da
 A. Jonathan to Saul.
 Q. Who took his life in his hand and struck down the Philistine?
 A. David
+Q. What did David take in his hand?
+A. his life
+Q. Whom did David strike down?
+A. Goliath
 Q. Who worked a great salvation for all Israel?
-A. the Lord
-Q. For whom did the Lord work a great salvation?
+A. God
+Q. What did God work for all Israel?
+A. a great salvation
+Q. For whom did God work a great salvation?
 A. all Israel
-Q. Who saw the great salvation and rejoiced?
-A. Saul
+Q. Against what would Saul sin by killing David without cause?
+A. innocent blood
+Q. By doing what would Saul sin against innocent blood?
+A. killing David without cause
 
 19:6
 SitQ. Who to whom, “As the Lord lives, he shall not be put to death.”
@@ -72,11 +104,17 @@ Q. To whose voice did Saul listen?
 A. Jonathan
 Q. Who listened to the voice of Jonathan?
 A. Saul
-Q. Whose life did Saul swear to spare?
-A. David's
+Q. Who did Saul swear shall not be put to death?
+A. David
+Q. Who did Saul say lives?
+A. God
 
 19:7
-Q. Who called David and brought him to Saul?
+Q. Who called David?
+A. Jonathan
+Q. Whom did Jonathan call?
+A. David
+Q. Who brought David to Saul?
 A. Jonathan
 Q. Whom did Jonathan bring to Saul?
 A. David
@@ -84,39 +122,59 @@ Q. To whom did Jonathan bring David?
 A. Saul
 Q. In whose presence was David as before?
 A. Saul's
+Q. Who was in Saul's presence as before?
+A. David
 
 19:8
+Q. When did David go out and fight with the Philistines?
+A. when there was war again
 Q. Who went out and fought with the Philistines when there was war again?
 A. David
 Q. With whom did David fight when there was war again?
 A. the Philistines
-Q. With what did David strike the Philistines?
-A. a great blow
-Q. What did the Philistines do after David struck them with a great blow?
-A. they fled before him
+Q. How did David strike the Philistines?
+A. with a great blow
+Q. Whom did David strike with a great blow?
+A. the Philistines
+Q. Who fled before David?
+A. the Philistines
+Q. Before whom did the Philistines flee?
+A. David
 
 19:9
 Q. What came upon Saul as he sat in his house?
-A. a harmful spirit from the Lord
-Q. Where was Saul sitting when the harmful spirit came upon him?
+A. a harmful spirit from God
+Q. From whom did a harmful spirit come upon Saul?
+A. God
+Q. Where was Saul sitting when a harmful spirit came upon him?
 A. in his house
-Q. What was in Saul's hand as he sat in his house?
+Q. What did Saul have in his hand as he sat in his house?
 A. his spear
-Q. Who was playing the lyre while Saul sat with his spear in his hand?
+Q. Who sat in his house with his spear in his hand?
+A. Saul
+Q. Who was playing the lyre?
 A. David
-Q. What instrument was David playing while Saul sat with his spear in his hand?
+Q. What instrument was David playing?
 A. the lyre
 
 19:10
+Q. Who sought to pin David to the wall with the spear?
+A. Saul
 Q. Whom did Saul seek to pin to the wall with the spear?
 A. David
 Q. With what did Saul seek to pin David to the wall?
 A. the spear
-Q. Who eluded Saul when Saul sought to pin him to the wall?
+Q. To what did Saul seek to pin David?
+A. the wall
+Q. Who eluded Saul?
 A. David
-Q. Where did Saul strike the spear when David eluded him?
+Q. Whom did David elude?
+A. Saul
+Q. What did Saul strike into the wall?
+A. the spear
+Q. Where did Saul strike the spear?
 A. into the wall
-Q. When did David flee and escape after eluding Saul's spear?
+Q. When did David flee and escape?
 A. that night
 
 19:11
@@ -124,37 +182,47 @@ SitQ. Who to whom, “If you do not escape with your life tonight, tomorrow you 
 A. Michal to David.
 Q. Who sent messengers to David's house to watch him?
 A. Saul
-Q. Where did Saul send messengers to watch David?
-A. David’s house
-Q. Why did Saul send messengers to watch David's house?
-A. that he might kill him in the morning
-Q. Who was David's wife who warned him to escape that night?
+Q. To whose house did Saul send messengers?
+A. David's
+Q. What were Saul's messengers to do at David's house?
+A. watch David
+Q. Why did Saul send messengers to watch David?
+A. that Saul might kill David in the morning
+Q. Whose wife was Michal?
+A. David's
+Q. Who was David's wife?
 A. Michal
-Q. When did Michal warn David he would be killed if he did not escape that night?
+Q. What did Michal say would happen to David tomorrow if he did not escape with his life tonight?
+A. he would be killed
+Q. When did Michal say David would be killed if he did not escape with his life tonight?
 A. tomorrow
 
 19:12
 Q. Who let David down through the window?
 A. Michal
+Q. Whom did Michal let down through the window?
+A. David
 Q. Through what did Michal let David down?
 A. the window
-Q. Who fled away and escaped after being let down through the window?
+Q. Who fled away and escaped after Michal let him down through the window?
 A. David
 
 19:13
+Q. Who took an image and laid it on the bed?
+A. Michal
 Q. What did Michal take and lay on the bed?
 A. an image
 Q. Where did Michal lay the image?
 A. on the bed
 Q. What did Michal put at the image's head?
-A. a pillow of goats’ hair
+A. a pillow of goats' hair
 Q. Where did Michal put the pillow of goats' hair?
-A. at its head
+A. at the image's head
 Q. With what did Michal cover the image?
 A. the clothes
-FQ. What can image also mean?
+FQ. What can “image” also mean?
 A. a household god
-FQ. What can a household god also mean?
+FQ. What can “a household god” also mean?
 A. image
 
 19:14
@@ -164,63 +232,101 @@ Q. Whom did Saul send messengers to take?
 A. David
 Q. Who sent messengers to take David?
 A. Saul
-Q. What condition did Michal claim David was in?
-A. sick
+Q. Who did Michal say was sick?
+A. David
+Q. What did Michal say about David?
+A. he was sick
 
 19:15
 SitQ. Who to whom, “Bring him up to me in the bed, that I may kill him.”
-A. Saul to the messengers.
-Q. How were the messengers to bring David up to Saul?
+A. Saul to his messengers.
+Q. Who sent the messengers to see David?
+A. Saul
+Q. Whom did Saul send the messengers to see?
+A. David
+Q. Whom were the messengers to bring up to Saul in the bed?
+A. David
+Q. To whom did Saul say the messengers were to bring David up?
+A. Saul
+Q. How did Saul say the messengers were to bring David up to him?
 A. in the bed
-Q. Why did Saul want David brought up to him in the bed?
-A. that I may kill him
+Q. Why did Saul say the messengers were to bring David up to him in the bed?
+A. that Saul may kill David
 
 19:16
 Q. What was in the bed when Saul's messengers came in?
 A. the image
+Q. Who came in when the image was in the bed?
+A. Saul's messengers
 Q. What was at the image's head when Saul's messengers came in?
-A. the pillow of goats’ hair
+A. the pillow of goats' hair
 
 19:17
 SitQ. Who to whom, “Why have you deceived me thus and let my enemy go, so that he has escaped?”
 A. Saul to Michal.
 SitQ. Who to whom, “He said to me, ‘Let me go. Why should I kill you?’”
 A. Michal to Saul.
-Q. Whom did Saul accuse of deceiving him and letting his enemy escape?
+SitQ. Who to whom, “Let me go.”
+A. David to Michal.
+SitQ. Who to whom, “Why should I kill you?”
+A. David to Michal.
+Q. Who did Saul say had deceived him?
 A. Michal
-Q. Who was the escaped enemy whom Saul accused Michal of letting go?
+Q. Whom did Saul say Michal let go?
 A. David
+Q. Who did Saul say had escaped?
+A. David
+Q. Who answered Saul?
+A. Michal
 
 19:18
-Q. To whom did David come after fleeing and escaping?
+Q. Who fled and escaped and came to Samuel at Ramah?
+A. David
+Q. To whom did David come at Ramah?
 A. Samuel
 Q. Where did David come to Samuel?
 A. Ramah
+Q. What did David tell Samuel?
+A. all that Saul had done to David
 Q. Who went and lived at Naioth with David?
 A. Samuel
 Q. Where did David and Samuel go and live?
 A. Naioth
 
 19:19
-Q. Where was David when Saul received a report of his whereabouts?
-A. Naioth in Ramah
+Q. To whom was it told that David was at Naioth in Ramah?
+A. Saul
+Q. What was told Saul about David?
+A. that David was at Naioth in Ramah
+Q. Who was at Naioth in Ramah, according to what was told Saul?
+A. David
 
 19:20
-Q. Who sent messengers to take David at Naioth?
+Q. Who sent messengers to take David?
 A. Saul
-Q. What were the company of the prophets doing when Saul's messengers saw them?
+Q. Whom did Saul send messengers to take?
+A. David
+Q. Who saw the company of the prophets prophesying?
+A. Saul's messengers
+Q. What was the company of the prophets doing when Saul's messengers saw them?
 A. prophesying
-Q. Who stood as head over the company of the prophets?
+Q. Who was standing as head over the company of the prophets?
 A. Samuel
+Q. Over whom was Samuel standing as head?
+A. the company of the prophets
 Q. Who came upon the messengers of Saul?
 A. the Spirit of God
+Q. Upon whom did the Spirit of God come?
+A. the messengers of Saul
 Q. What did Saul's messengers do when the Spirit of God came upon them?
 A. they also prophesied
 
 19:21
+Q. Who sent other messengers?
+A. Saul
 Q. What did the other messengers Saul sent do?
 A. they also prophesied
-Q. How many times did Saul send messengers before going himself?
+Q. How many times did Saul send messengers before he himself went to Ramah?
 A. three
 Q. What did the messengers Saul sent the third time do?
 A. they also prophesied
@@ -228,29 +334,43 @@ A. they also prophesied
 19:22
 SitQ. Who said it, “Where are Samuel and David?”
 A. Saul.
+Q. Who himself went to Ramah and came to the great well that is in Secu?
+A. Saul
 Q. Where did Saul himself go after sending messengers three times?
 A. Ramah
-Q. To what did Saul come in Secu?
+Q. What did Saul come to in Secu?
 A. the great well
-Q. Where was the great well to which Saul came?
+Q. Where was the great well that Saul came to?
 A. Secu
-Q. Where were Samuel and David when Saul asked about their whereabouts?
-A. Naioth in Ramah
+Q. About whom did Saul ask?
+A. Samuel and David
+Q. Where were Samuel and David?
+A. at Naioth in Ramah
 
 19:23
-Q. Where did Saul go after learning where Samuel and David were?
+Q. Where did Saul go?
 A. Naioth in Ramah
 Q. Who came upon Saul as he went to Naioth in Ramah?
 A. the Spirit of God
+Q. Upon whom did the Spirit of God come as he went to Naioth in Ramah?
+A. Saul
 Q. What did Saul do as he went until he came to Naioth in Ramah?
-A. he prophesied
+A. prophesied
+Q. Until where did Saul prophesy as he went?
+A. Naioth in Ramah
 
 19:24
-Q. What did Saul strip off before prophesying before Samuel?
+Q. What did Saul strip off?
 A. his clothes
 Q. Before whom did Saul prophesy?
 A. Samuel
+Q. What did Saul do all that day and all that night?
+A. lay naked
 Q. How long did Saul lie naked?
 A. all that day and all that night
 Q. Who stripped off his clothes and prophesied before Samuel?
 A. Saul
+Q. Who might also be among the prophets, according to what is said?
+A. Saul
+Q. Among whom might Saul also be, according to what is said?
+A. the prophets

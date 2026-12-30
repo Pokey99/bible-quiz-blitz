@@ -124,18 +124,16 @@ a { color: inherit; }
 }
 
 .brand-mark {
-  width: 35px;
-  height: 35px;
+  width: 44px;
+  height: 44px;
   display: grid;
   place-items: center;
   overflow: hidden;
-  border-radius: 11px;
+  border-radius: 13px;
   background: var(--gold);
 }
 
 .brand-mark img { display: block; width: 100%; height: 100%; }
-.brand-accent { color: #2382a9; }
-
 main {
   width: min(760px, calc(100% - 2rem));
   margin: 0 auto;
@@ -256,16 +254,6 @@ h1, h2 {
 }
 .prior-option .check-mark { flex: 0 0 19px; }
 .prior-option input:checked + .check-mark { border-color: var(--forest); background: var(--forest); }
-.prior-option input:checked + .check-mark::after {
-  content: '';
-  display: block;
-  width: 8px;
-  height: 4px;
-  margin: 5px 0 0 4px;
-  transform: rotate(-45deg);
-  border-bottom: 2px solid white;
-  border-left: 2px solid white;
-}
 
 .prior-option input:focus-visible + .check-mark { outline: 3px solid #bd8a37; outline-offset: 3px; }
 .week-help { margin-top: 0.35rem; }
@@ -302,16 +290,19 @@ h1, h2 {
   border: 1.5px solid #aeb8af;
   border-radius: 5px;
   background: white;
+  position: relative;
 }
 
 .check-card input:checked + .check-mark { border-color: var(--forest); background: var(--forest); }
+.prior-option input:checked + .check-mark::after,
 .check-card input:checked + .check-mark::after {
   content: '';
-  display: block;
+  position: absolute;
+  top: 50%;
+  left: 50%;
   width: 8px;
   height: 4px;
-  margin: 5px 0 0 4px;
-  transform: rotate(-45deg);
+  transform: translate(-50%, -50%) rotate(-45deg);
   border-bottom: 2px solid white;
   border-left: 2px solid white;
 }
@@ -361,9 +352,87 @@ h1, h2 {
 .button-secondary { border-color: #dfe4dc; background: white; color: var(--forest); }
 .button-secondary:hover { background: var(--sage-light); }
 .button-quiet { min-height: 39px; border-color: #d9e2d9; background: transparent; color: var(--forest); }
-.start-button { width: 100%; margin-top: 1rem; }
+.setup-actions { margin-top: 1rem; }
+.setup-actions .button { width: 100%; }
+.view-questions-button { width: 100%; margin-top: 1rem; }
+.start-button { margin-top: 0; }
 .start-button span, .card-actions span { font-size: 1.1rem; }
 .form-message { min-height: 1.2em; margin: 0.65rem 0 0; color: var(--red); font-size: 0.8rem; }
+
+.question-list-panel { margin: 0 0 2rem; padding: clamp(1rem, 4vw, 1.5rem); }
+.question-list-panel .section-heading { margin-bottom: 0.75rem; }
+.question-list-scope { margin-bottom: 0.25rem; color: var(--ink); font-size: 0.82rem; font-weight: 650; }
+.question-list-count { margin-bottom: 0; color: var(--muted); font-size: 0.78rem; }
+.question-list-help { margin-top: 0.15rem; }
+.question-list-back { margin: 0.9rem 0; }
+.question-list-scroll {
+  max-height: min(68vh, 52rem);
+  overflow: auto;
+  overscroll-behavior: contain;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--paper);
+}
+.question-list-scroll:focus-visible { outline-color: var(--accent); }
+.question-list { margin: 0; padding: 0.75rem 1rem; }
+.question-verse-group + .question-verse-group { margin-top: 0.8rem; }
+.question-list-reference { margin: 0 0 0.2rem; color: var(--ink); font-size: 0.8rem; font-weight: 700; }
+.question-list-pair { margin: 0 0 0.28rem; }
+.question-list-pair:last-child { margin-bottom: 0; }
+.question-list-prompt,
+.question-list-answer { margin: 0; font-size: 0.8rem; line-height: 1.35; overflow-wrap: anywhere; }
+.question-list-prompt { color: var(--ink); }
+.question-list-answer { color: var(--muted); }
+
+.keywords-panel { margin: 0 0 2rem; padding: clamp(1rem, 4vw, 1.5rem); }
+.keywords-panel .section-heading { margin-bottom: 1rem; }
+.keyword-week-field { max-width: 24rem; }
+.keyword-filter-grid { margin-top: 0.8rem; }
+.keyword-legend { margin: 0.75rem 0; }
+.view-keywords-button { width: 100%; }
+.keyword-list-count { margin: 0.75rem 0 0.65rem; color: var(--muted); font-size: 0.75rem; }
+.keyword-list-scroll {
+  max-height: min(68vh, 52rem);
+  overflow: auto;
+  overscroll-behavior: contain;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 1rem;
+  background: var(--paper);
+}
+.keyword-list-scroll:focus-visible { outline-color: var(--accent); }
+.keyword-list { display: flex; flex-wrap: wrap; gap: 0.45rem; margin: 0; padding: 0; list-style: none; }
+.keyword-chip {
+  display: inline-block;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 0.35rem 0.65rem;
+  background: var(--sage-light);
+  color: var(--ink);
+  font-size: 0.83rem;
+  line-height: 1.25;
+}
+.keyword-chip.is-year-keyword {
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 2px;
+}
+.keyword-document-panel { margin: 0 0 2rem; padding: clamp(1rem, 4vw, 1.5rem); }
+.keyword-document-panel .section-heading { margin-bottom: 0.6rem; }
+.keyword-text-overview { margin: 0 0 0.8rem; color: var(--ink); font-size: 0.9rem; font-weight: 650; }
+.keyword-document-back { margin-bottom: 0.4rem; }
+.keyword-scripture-content {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: clamp(1rem, 4vw, 1.5rem);
+  background: var(--paper);
+  color: var(--ink);
+}
+.keyword-scripture-content p { margin: 0 0 1rem; white-space: pre-wrap; }
+.keyword-scripture-content p:last-child { margin-bottom: 0; }
+.keyword-scripture-content strong { font-weight: 750; }
+.keyword-scripture-content u { text-decoration-thickness: 1.5px; text-underline-offset: 2px; }
 
 .quiz-panel { margin-top: 1.5rem; padding: clamp(1rem, 4vw, 1.75rem); }
 .quiz-topline { min-height: 38px; display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; }
@@ -431,6 +500,9 @@ h1, h2 {
   .intro { padding: 1.5rem 0 1.6rem; }
   .intro > p:last-child { max-width: 21rem; font-size: 0.87rem; }
   .setup-panel, .history-panel, .result-panel { border-radius: 14px; padding: 1.1rem; }
+  .question-list-panel { border-radius: 14px; padding: 1.1rem; }
+  .keywords-panel { border-radius: 14px; padding: 1.1rem; }
+  .keyword-document-panel { border-radius: 14px; padding: 1.1rem; }
   .section-heading { margin-bottom: 1.15rem; }
   .section-heading h2 { font-size: 1.5rem; }
   .form-grid { grid-template-columns: 1fr; gap: 0.7rem; }
@@ -559,7 +631,6 @@ main { width: min(680px, calc(100% - 1.25rem)); }
 .menu-button:hover, .menu-button[aria-expanded="true"] { background: var(--sage-light); }
 .app-menu { border-color: var(--line); background: var(--paper); }
 .app-menu button:hover { background: var(--sage-light); }
-.brand-accent { color: #2382a9; }
 :focus-visible { outline-color: #2382a9; }
 .timer-track span { background: #2382a9; }
 .timer-track.is-low span { background: #b42318; }

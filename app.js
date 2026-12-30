@@ -25,8 +25,28 @@
   const BOOK_ORDER = new Map([['1 Samuel', 1], ['2 Samuel', 2], ['1 Kings', 3]]);
   const elements = {
     setupPanel: document.getElementById('setup-panel'),
+    questionsPanel: document.getElementById('questions-panel'),
+    keywordsPanel: document.getElementById('keywords-panel'),
     historyPanel: document.getElementById('history-panel'),
     setupForm: document.getElementById('setup-form'),
+    viewQuestionsButton: document.getElementById('view-questions-button'),
+    questionListTitle: document.getElementById('question-list-title'),
+    questionListScope: document.getElementById('question-list-scope'),
+    questionListCount: document.getElementById('question-list-count'),
+    questionList: document.getElementById('question-list'),
+    questionListBack: document.getElementById('question-list-back'),
+    keywordWeekSelect: document.getElementById('keyword-week-select'),
+    keywordTypeFilter: document.getElementById('keyword-type-filter'),
+    keywordSort: document.getElementById('keyword-sort'),
+    keywordList: document.getElementById('keyword-list'),
+    keywordListCount: document.getElementById('keyword-list-count'),
+    viewKeywordsButton: document.getElementById('view-keywords-button'),
+    keywordDocumentPanel: document.getElementById('keyword-document-panel'),
+    keywordDocumentTitle: document.getElementById('keyword-document-title'),
+    keywordTextOverview: document.getElementById('keyword-text-overview'),
+    keywordDocumentBack: document.getElementById('keyword-document-back'),
+    keywordDocumentStatus: document.getElementById('keyword-document-status'),
+    keywordScriptureContent: document.getElementById('keyword-scripture-content'),
     yearSelect: document.getElementById('year-select'),
     chapterSelect: document.getElementById('chapter-select'),
     weekSelect: document.getElementById('week-select'),
@@ -76,6 +96,7 @@
   };
 
   let questions = [];
+  let keywordsByWeek = [];
   let session = null;
   let lastSessionConfig = null;
   let timerInterval = null;
@@ -222,6 +243,163 @@
     });
   }
 
+  function orderQuestions(items) {
+    return items
+      .map((question, index) => ({ question, index }))
+      .sort((left, right) => {
+        const yearDifference = left.question.year - right.question.year;
+        if (yearDifference) return yearDifference;
+        const leftBook = canonicalBook(left.question.book);
+        const rightBook = canonicalBook(right.question.book);
+        const leftBookOrder = BOOK_ORDER.get(leftBook);
+        const rightBookOrder = BOOK_ORDER.get(rightBook);
+        if (leftBookOrder !== undefined && rightBookOrder !== undefined && leftBookOrder !== rightBookOrder) {
+          return leftBookOrder - rightBookOrder;
+        }
+        const bookDifference = leftBook.localeCompare(rightBook, undefined, { numeric: true });
+        if (bookDifference) return bookDifference;
+        return left.question.chapter - right.question.chapter
+          || left.question.verse - right.question.verse
+          || left.index - right.index;
+      })
+      .map(({ question }) => question);
+  }
+
+  function viewQuestions() {
+    elements.formMessage.textContent = '';
+    const pool = selectedQuestions();
+    if (!pool.length) {
+      elements.formMessage.textContent = 'Choose at least one question type with available questions.';
+      return;
+    }
+
+    const prefixes = { regular: 'Q.', footnote: 'FQ.', situation: 'SitQ.' };
+    const list = document.createDocumentFragment();
+    let currentReference = '';
+    let verseGroup = null;
+    orderQuestions(pool).forEach((item) => {
+      const referenceText = `${item.book} ${item.chapter}:${item.verse}`;
+      if (referenceText !== currentReference) {
+        currentReference = referenceText;
+        verseGroup = document.createElement('div');
+        verseGroup.className = 'question-verse-group';
+        const reference = document.createElement('h3');
+        reference.className = 'question-list-reference';
+        reference.textContent = referenceText;
+        verseGroup.append(reference);
+        list.append(verseGroup);
+      }
+
+      const pair = document.createElement('div');
+      pair.className = 'question-list-pair';
+      const question = document.createElement('p');
+      question.className = 'question-list-prompt';
+      question.textContent = `${prefixes[item.type] || 'Q.'} ${item.question}`;
+      const answer = document.createElement('p');
+      answer.className = 'question-list-answer';
+      answer.textContent = `A. ${item.answer}`;
+      pair.append(question, answer);
+      verseGroup.append(pair);
+    });
+    elements.questionList.replaceChildren(list);
+    elements.questionListScope.textContent = scopeDescription();
+    elements.questionListCount.textContent = `${pool.length} ${pool.length === 1 ? 'question' : 'questions'} match these settings.`;
+    showPage('questions-panel');
+    closeAppMenu();
+    elements.questionListTitle.focus();
+    elements.questionsPanel.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+
+  function renderKeywords() {
+    const week = keywordsByWeek.find((entry) => entry.week === Number(elements.keywordWeekSelect.value));
+    if (!week) {
+      elements.keywordList.replaceChildren();
+      elements.keywordListCount.textContent = '';
+      elements.viewKeywordsButton.href = '#';
+      return;
+    }
+
+    elements.viewKeywordsButton.href = `./keywords/2027/original/week-${week.week}.html`;
+    const yearKeywords = new Set(week.yearKeywords.map((keyword) => keyword.toLocaleLowerCase()));
+    let keywords = week.keywords.filter((keyword) => {
+      const isYearKeyword = yearKeywords.has(keyword.toLocaleLowerCase());
+      if (elements.keywordTypeFilter.value === 'weekly') return !isYearKeyword;
+      if (elements.keywordTypeFilter.value === 'yearly') return isYearKeyword;
+      return true;
+    });
+    if (elements.keywordSort.value === 'alphabetical') {
+      keywords = [...keywords].sort((left, right) => left.localeCompare(right, undefined, { sensitivity: 'base' }));
+    }
+
+    const items = keywords.map((keyword) => {
+      const item = document.createElement('li');
+      const label = document.createElement('span');
+      const isYearKeyword = yearKeywords.has(keyword.toLocaleLowerCase());
+      label.className = isYearKeyword ? 'keyword-chip is-year-keyword' : 'keyword-chip';
+      label.textContent = keyword;
+      if (isYearKeyword) {
+        label.title = 'Key for the year';
+        label.setAttribute('aria-label', `${keyword}, key for the year`);
+      }
+      item.append(label);
+      return item;
+    });
+    elements.keywordList.replaceChildren(...items);
+    const filterLabel = elements.keywordTypeFilter.selectedOptions[0].textContent.toLowerCase();
+    const sortLabel = elements.keywordSort.value === 'alphabetical' ? 'alphabetically' : 'in document order';
+    elements.keywordListCount.textContent = `${keywords.length} ${keywords.length === 1 ? 'keyword' : 'keywords'} · ${filterLabel} · ${sortLabel}`;
+  }
+
+  function populateKeywords() {
+    const entries = weekEntries(2027);
+    elements.keywordWeekSelect.replaceChildren(...entries.map((entry) => {
+      const option = document.createElement('option');
+      option.value = String(entry.week);
+      option.textContent = `Week ${entry.week} · ${entry.label}`;
+      return option;
+    }));
+    elements.keywordWeekSelect.value = String(entries.length ? entries[0].week : '');
+    renderKeywords();
+  }
+
+  async function viewKeywordDocument() {
+    const week = weekEntries(2027).find((entry) => entry.week === Number(elements.keywordWeekSelect.value));
+    if (!week) {
+      elements.keywordDocumentStatus.textContent = 'Select a study week to view its scripture document.';
+      return;
+    }
+
+    elements.keywordDocumentStatus.textContent = '';
+    elements.keywordDocumentTitle.textContent = `Week ${week.week} scripture`;
+    elements.keywordTextOverview.textContent = `Text covered: ${week.label}`;
+    elements.keywordScriptureContent.replaceChildren();
+    elements.viewKeywordsButton.disabled = true;
+    try {
+      const response = await fetch(`./keywords/2027/original/week-${week.week}.html`);
+      if (!response.ok) throw new Error(`Week ${week.week} document request failed with status ${response.status}`);
+      const source = new DOMParser().parseFromString(await response.text(), 'text/html');
+      const paragraphs = [...source.querySelectorAll('main > p')];
+      if (!paragraphs.length) throw new Error(`Week ${week.week} document did not contain scripture paragraphs`);
+
+      elements.keywordScriptureContent.replaceChildren(...paragraphs.map((paragraph) => (
+        document.importNode(paragraph, true)
+      )));
+      showPage('keyword-document-panel');
+      closeAppMenu();
+      elements.keywordDocumentTitle.focus();
+      elements.keywordDocumentPanel.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    } catch (error) {
+      console.error(`Unable to open the Week ${week.week} scripture document.`, error);
+      elements.keywordDocumentStatus.textContent = 'The scripture document could not be loaded. Please try again.';
+      showPage('keyword-document-panel');
+      closeAppMenu();
+      elements.keywordDocumentTitle.focus();
+      elements.keywordDocumentPanel.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    } finally {
+      elements.viewKeywordsButton.disabled = false;
+    }
+  }
+
   function populateYears() {
     const years = [...new Set(questions.map((question) => question.year))].sort((a, b) => a - b);
     const allYears = document.createElement('option');
@@ -295,7 +473,11 @@
       elements.weekSelect.value = currentOption && !currentOption.disabled ? currentWeek : '';
     }
     elements.weekSelect.disabled = false;
-    elements.weekHelp.textContent = `Choose a week and/or chapter to narrow the cards. Earlier material can be included when using one filter alone.`;
+    const unavailableWeeks = weeks.filter((week) => !week.available);
+    const notImplemented = unavailableWeeks.length
+      ? ` Weeks ${unavailableWeeks.map((week) => week.week).join(', ')} are not implemented yet.`
+      : '';
+    elements.weekHelp.textContent = `Choose a week and/or chapter to narrow the cards. Earlier material can be included when using one filter alone.${notImplemented}`;
     updatePriorOptions();
   }
 
@@ -334,7 +516,9 @@
       const availableChapters = [...new Set(questions
         .filter((question) => (selectedYear() === null || question.year === selectedYear())
           && question.book === book
-          && (!elements.includePriorChapters.checked || question.chapter <= selectedChapter))
+          && (elements.includePriorChapters.checked
+            ? question.chapter <= selectedChapter
+            : question.chapter === selectedChapter))
         .map((question) => question.chapter))]
         .sort((a, b) => a - b);
       const consecutive = availableChapters.every((value, index) => index === 0 || value === availableChapters[index - 1] + 1);
@@ -553,7 +737,7 @@
   }
 
   function showPage(panelId) {
-    [elements.setupPanel, elements.historyPanel, elements.quizPanel, elements.resultPanel]
+    [elements.setupPanel, elements.questionsPanel, elements.keywordsPanel, elements.keywordDocumentPanel, elements.historyPanel, elements.quizPanel, elements.resultPanel]
       .forEach((panel) => { panel.hidden = panel.id !== panelId; });
     document.body.classList.toggle('is-fixed-practice-page', panelId === 'quiz-panel' || panelId === 'result-panel');
   }
@@ -561,14 +745,6 @@
   function closeAppMenu() {
     elements.appMenu.hidden = true;
     elements.menuButton.setAttribute('aria-expanded', 'false');
-  }
-
-  function showQuestionView() {
-    const panelId = session ? 'quiz-panel' : 'result-panel';
-    showPage(panelId);
-    closeAppMenu();
-    const activeView = document.getElementById(panelId);
-    activeView.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
 
   function setTheme(theme, save = true) {
@@ -590,22 +766,25 @@
   }
 
   function returnToDefault() {
-    if (session && session.mode === 'continuous') {
-      showQuestionView();
-      return;
+    startDefaultSession();
+  }
+
+  function startDefaultSession() {
+    if (timerInterval !== null) {
+      window.clearInterval(timerInterval);
+      timerInterval = null;
     }
-    const newestYear = [...new Set(questions.map((question) => question.year))].sort((a, b) => a - b).pop();
-    elements.yearSelect.value = String(newestYear);
-    updateChapterOptions();
-    elements.chapterSelect.value = 'all';
+    session = null;
+    const years = [...new Set(questions.map((question) => question.year))].sort((a, b) => a - b);
+    elements.yearSelect.value = String(years[years.length - 1]);
     elements.weekSelect.value = '';
     elements.includePriorChapters.checked = false;
     elements.includePriorWeeks.checked = false;
-    updateWeekOptions();
     document.querySelectorAll('input[name="type"]').forEach((input) => { input.checked = true; });
-    document.querySelector('input[name="mode"][value="count"]').checked = true;
-    setMode('count');
-    elements.countInput.value = '10';
+    updateChapterOptions();
+    elements.weekSelect.value = '';
+    updateWeekOptions();
+    updatePriorOptions();
     updateAvailableQuestions();
     startSession(null, true);
   }
@@ -726,6 +905,19 @@
         throw new Error('Question file list is empty or invalid');
       }
 
+      const keywordsResponse = await fetch('./keywords/2027.json');
+      if (!keywordsResponse.ok) throw new Error(`Keyword file request failed with status ${keywordsResponse.status}`);
+      const keywordData = await keywordsResponse.json();
+      if (!keywordData || keywordData.year !== 2027 || !Array.isArray(keywordData.weeks)
+        || keywordData.weeks.length !== 8
+        || keywordData.weeks.some((week, index) => week.week !== index + 1
+          || !Array.isArray(week.keywords)
+          || !Array.isArray(week.yearKeywords)
+          || week.yearKeywords.some((keyword) => !week.keywords.includes(keyword)))) {
+        throw new Error('Keyword file is invalid or incomplete');
+      }
+      keywordsByWeek = keywordData.weeks;
+
       const filePaths = new Set();
       const questionSets = await Promise.all(manifest.files.map(async (file) => {
         if (!file || typeof file.path !== 'string'
@@ -746,8 +938,9 @@
       if (!questions.length) throw new Error('No questions were found in the registered .txt files');
       populateYears();
       updateChapterOptions();
+      populateKeywords();
       renderHistory();
-      startSession(null, true);
+      startDefaultSession();
     } catch (error) {
       console.error('Unable to load quiz questions.', error);
       elements.setupPanel.hidden = false;
@@ -757,6 +950,19 @@
   }
 
   elements.setupForm.addEventListener('submit', startSession);
+  elements.viewQuestionsButton.addEventListener('click', viewQuestions);
+  elements.questionListBack.addEventListener('click', () => {
+    openPanel('setup-panel');
+    elements.viewQuestionsButton.focus();
+  });
+  elements.keywordWeekSelect.addEventListener('change', renderKeywords);
+  elements.keywordTypeFilter.addEventListener('change', renderKeywords);
+  elements.keywordSort.addEventListener('change', renderKeywords);
+  elements.viewKeywordsButton.addEventListener('click', viewKeywordDocument);
+  elements.keywordDocumentBack.addEventListener('click', () => {
+    openPanel('keywords-panel');
+    elements.viewKeywordsButton.focus();
+  });
   elements.yearSelect.addEventListener('change', updateChapterOptions);
   elements.chapterSelect.addEventListener('change', () => {
     updateWeekOptions();
@@ -785,7 +991,7 @@
   elements.appMenu.querySelectorAll('[data-panel]').forEach((button) => {
     button.addEventListener('click', () => {
       if (document.getElementById(button.dataset.panel).hidden) openPanel(button.dataset.panel);
-      else showQuestionView();
+      else closeAppMenu();
     });
   });
   document.addEventListener('click', (event) => {

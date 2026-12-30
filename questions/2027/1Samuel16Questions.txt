@@ -6,255 +6,371 @@ Chapter 16
 16:1
 SitQ. Who to whom, “How long will you grieve over Saul, since I have rejected him from being king over Israel?”
 A. God to Samuel.
-SitQ. Who to whom, “Fill your horn with oil, and go.”?
+SitQ. Who to whom, “Fill your horn with oil, and go.”
 A. God to Samuel.
-SitQ. Who to whom, “I will send you to Jesse the Bethlehemite, for I have provided for myself a king among his sons.”?
+SitQ. Who to whom, “I will send you to Jesse the Bethlehemite, for I have provided for myself a king among his sons.”
 A. God to Samuel.
-Q. Who has God rejected from being king over Israel?
+Q. Over whom did God ask how long Samuel would grieve?
 A. Saul
-Q. God has rejected Saul from being what?
+Q. Whom has God rejected from being king over Israel?
+A. Saul
+Q. From being what has God rejected Saul?
 A. king over Israel
-Q. Who has rejected Saul from being king over Israel?
-A. God
-Q. Where will God send Samuel?
+Q. Over whom has God rejected Saul from being king?
+A. Israel
+Q. What did God say Samuel should fill with oil?
+A. Samuel's horn
+Q. With what did God say Samuel should fill his horn?
+A. oil
+Q. To whom did God say he would send Samuel?
 A. Jesse the Bethlehemite
-Q. Who will God send to Jesse the Bethlehemite?
+Q. Whom did God say he would send to Jesse the Bethlehemite?
 A. Samuel
-Q. Who will send Samuel to Jesse the Bethlehemite?
-A. God
-Q. Why will God send Samuel to Jesse the Bethlehemite?
-A. for God has provided for himself a king among Jesse the Bethlehemite's sons
-Q. What has God provided for himself among Jesse the Bethlehemite's sons?
+Q. Why did God say he would send Samuel to Jesse?
+A. because God has provided for himself a king among Jesse's sons
+Q. What did God say he has provided for himself among Jesse's sons?
 A. a king
+Q. Among whose sons did God say he has provided a king for himself?
+A. Jesse's
 
 16:2
 SitQ. Who to whom, “How can I go?”
 A. Samuel to God.
-SitQ. Who to whom, “If Saul hears it, he will kill me.”?
+SitQ. Who to whom, “If Saul hears it, he will kill me.”
 A. Samuel to God.
-SitQ. Who to whom, “Take a heifer with you and say, ‘I have come to sacrifice to the Lord.’”?
+SitQ. Who to whom, “Take a heifer with you and say, ‘I have come to sacrifice to the Lord.’”
 A. God to Samuel.
-Q. Who will Saul kill if he hears it?
-A. Samuel
-Q. Who will kill Samuel if he hears it?
+Q. Who did Samuel say would kill him?
 A. Saul
-Q. What should Samuel take with him?
+Q. Whom did Samuel say Saul would kill?
+A. Samuel
+Q. What did God say Samuel should take with him?
 A. a heifer
+Q. What did God say Samuel should say he has come to do?
+A. sacrifice to God
+Q. To whom did God say Samuel should say he has come to sacrifice?
+A. God
 
 16:3
-Q. Samuel is to invite who to the sacrifice?
+SitQ. Who to whom, “And invite Jesse to the sacrifice, and I will show you what you shall do.”
+A. God to Samuel.
+SitQ. Who to whom, “And you shall anoint for me him whom I declare to you.”
+A. God to Samuel.
+Q. Whom did God say Samuel should invite to the sacrifice?
 A. Jesse
-Q. Who is to invite Jesse to the sacrifice?
-A. Samuel
-Q. Who will show Samuel what he shall do?
+Q. To what did God say Samuel should invite Jesse?
+A. the sacrifice
+Q. What did God say he would show Samuel?
+A. what Samuel shall do
+Q. Whom did God say Samuel should anoint for him?
+A. the one whom God declares to Samuel
+Q. For whom did God say Samuel should anoint the one whom God would declare?
 A. God
-Q. God will show who what he shall do?
-A. Samuel
-Q. Who shall Samuel anoint?
-A. him whom God declares to Samuel
 
 16:4
 SitQ. Who to whom, “Do you come peaceably?”
-A. The elders of the city to Samuel.
-Q. Who did what the Lord commanded?
+A. The elders of Bethlehem to Samuel.
+Q. Who did what God commanded?
 A. Samuel
 Q. Who came to Bethlehem?
 A. Samuel
+Q. To where did Samuel come?
+A. Bethlehem
 Q. Who came to meet Samuel trembling?
-A. The elders of the city
-Q. Who did the elders of the city come to meet?
+A. the elders of Bethlehem
+Q. Whom did the elders of Bethlehem come to meet?
 A. Samuel
+Q. How did the elders of Bethlehem come to meet Samuel?
+A. trembling
 
 16:5
-SitQ. Who to whom, “Peaceably; I have come to sacrifice to the Lord.”?
-A. Samuel to The elders of the city.
-SitQ. Who to whom, “Consecrate yourselves, and come with me to the sacrifice.”?
-A. Samuel to The elders of the city.
-Q. Who did Samuel tell to consecrate themselves?
-A. The elders of the city
-Q. Where did Samuel tell the elders of the city to come?
-A. the sacrifice
-Q. Who consecrated Jesse?
+SitQ. Who to whom, “Peaceably; I have come to sacrifice to the Lord.”
+A. Samuel to the elders of Bethlehem.
+SitQ. Who to whom, “Consecrate yourselves, and come with me to the sacrifice.”
+A. Samuel to the elders of Bethlehem.
+Q. How did Samuel say he had come?
+A. peaceably
+Q. What did Samuel say he had come to do?
+A. sacrifice to God
+Q. To whom did Samuel say he had come to sacrifice?
+A. God
+Q. What did Samuel say the elders of Bethlehem should do?
+A. consecrate themselves and come with him to the sacrifice
+Q. Where did Samuel say the elders of Bethlehem should come with him?
+A. to the sacrifice
+Q. Who consecrated Jesse and his sons?
 A. Samuel
 Q. Whom did Samuel consecrate?
-A. Jesse
+A. Jesse and his sons
 Q. Who invited Jesse and his sons to the sacrifice?
-A. his sons and
-Q. What did his sons and invite?
-A. them to the sacrifice
+A. Samuel
+Q. Whom did Samuel invite to the sacrifice?
+A. Jesse and his sons
 
 16:6
-SitQ. Who thought it, “Surely the Lord’s anointed is before him.”?
+SitQ. Who thought it, “Surely the Lord’s anointed is before him.”
 A. Samuel.
-Q. What did Samuel think about Eliab?
-A. Eliab was the Lord’s anointed.
 Q. Who looked on Eliab?
 A. Samuel
 Q. On whom did Samuel look?
 A. Eliab
+Q. What did Samuel think was before him?
+A. God's anointed
 
 16:7
-SitQ. Who to whom, “Do not look on his appearance or on the height of his stature, because I have rejected him.”?
+SitQ. Who to whom, “Do not look on his appearance or on the height of his stature, because I have rejected him.”
 A. God to Samuel.
-SitQ. Who to whom, “For the Lord sees not as man sees: man looks on the outward appearance, but the Lord looks on the heart.”?
+SitQ. Who to whom, “For the Lord sees not as man sees: man looks on the outward appearance, but the Lord looks on the heart.”
 A. God to Samuel.
-Q. What should Samuel not look on?
-A. Eliab's appearance or on the height of Eliab's stature
-Q. Who looks on the outward appearance?
-A. man
+Q. What did God say Samuel should not look on?
+A. Eliab's appearance or the height of his stature
+Q. Why did God say Samuel should not look on Eliab's appearance or the height of his stature?
+A. because God has rejected Eliab
+Q. Who sees not as man sees?
+A. God
+Q. What did God say man looks on?
+A. the outward appearance
 Q. Who looks on the heart?
 A. God
+Q. What does God look on?
+A. the heart
 
 16:8
-SitQ. Who to whom, “Neither has the Lord chosen this one.”?
-A. Samuel to God.
+SitQ. Who to whom, “Neither has the Lord chosen this one.”
+A. Samuel to Jesse.
 Q. Who called Abinadab?
 A. Jesse
 Q. Who made Abinadab pass before Samuel?
 A. Jesse
-Q. What did Jesse call?
+Q. Whom did Jesse call?
 A. Abinadab
+Q. Before whom did Jesse make Abinadab pass?
+A. Samuel
+Q. Who did Samuel say had not chosen Abinadab?
+A. God
 
 16:9
-SitQ. Who to whom, “Neither has the Lord chosen this one.”?
-A. God to Samuel.
-Q. Who did Jesse make pass by?
+SitQ. Who to whom, “Neither has the Lord chosen this one.”
+A. Samuel to Jesse.
+Q. Who made Shammah pass by?
+A. Jesse
+Q. Whom did Jesse make pass by?
 A. Shammah
 Q. What did Jesse make Shammah do?
 A. pass by
+Q. Who did Samuel say had not chosen Shammah?
+A. God
 
 16:10
-SitQ. Who to whom, “The Lord has not chosen these.”?
+SitQ. Who to whom, “The Lord has not chosen these.”
 A. Samuel to Jesse.
-Q. Who did Jesse make pass before Samuel?
-A. seven of his sons
+Q. Who made seven of Jesse's sons pass before Samuel?
+A. Jesse
+Q. Whom did Jesse make pass before Samuel?
+A. seven of Jesse's sons
 Q. What did Jesse make seven of his sons do?
 A. pass before Samuel
+Q. How many of his sons did Jesse make pass before Samuel?
+A. seven
+Q. Before whom did Jesse make seven of his sons pass?
+A. Samuel
+Q. Whom did Samuel say God had not chosen?
+A. the seven of Jesse's sons who passed before Samuel
 
 16:11
 SitQ. Who to whom, “Are all your sons here?”
 A. Samuel to Jesse.
-SitQ. Who to whom, “There remains yet the youngest, but behold, he is keeping the sheep.”?
+SitQ. Who to whom, “There remains yet the youngest, but behold, he is keeping the sheep.”
 A. Jesse to Samuel.
-SitQ. Who to whom, “Send and get him, for we will not sit down till he comes here.”?
+SitQ. Who to whom, “Send and get him, for we will not sit down till he comes here.”
 A. Samuel to Jesse.
-Q. Who is keeping the sheep?
-A. the youngest
-Q. What is the youngest keeping?
+Q. Who is the youngest of Jesse's sons?
+A. David
+Q. What did Jesse say David is keeping?
 A. the sheep
-FQ. What can youngest also mean?
+Q. Who did Jesse say is keeping the sheep?
+A. David
+Q. What did Samuel say Jesse should do about David?
+A. send and get him
+FQ. What can “youngest” also mean?
 A. smallest
-FQ. What can smallest also mean?
+FQ. What can “smallest” also mean?
 A. youngest
 
 16:12
-SitQ. Who said it, “Arise, anoint him, for this is he.”?
-A. God.
-Q. Who sent and brought him in?
-A. God
-Q. Who was ruddy?
+SitQ. Who to whom, “Arise, anoint him, for this is he.”
+A. God to Samuel.
+Q. Whom did God say Samuel should anoint?
 A. David
-Q. Who had beautiful eyes?
+Q. What did God say Samuel should do to David?
+A. anoint him
+Q. Who sent and brought David in?
+A. Jesse
+Q. Whom did Jesse send and bring in?
 A. David
-Q. Who was handsome?
+Q. What three things were true of David when Jesse brought him in?
+A. he was ruddy, had beautiful eyes, and was handsome
+Q. What was beautiful about David?
+A. his eyes
+Q. Who was ruddy and had beautiful eyes and was handsome?
 A. David
 
 16:13
 Q. Who took the horn of oil?
 A. Samuel
-Q. Who anointed him in the midst of his brothers?
-A. Samuel
 Q. What did Samuel take?
 A. the horn of oil
-Q. Who rose up?
+Q. Whom did Samuel anoint?
+A. David
+Q. Who anointed David in the midst of his brothers?
 A. Samuel
-Q. Who went to Ramah?
+Q. In the midst of whom did Samuel anoint David?
+A. David's brothers
+Q. Who rushed upon David from that day forward?
+A. the Spirit of the Lord
+Q. Upon whom did the Spirit of the Lord rush from that day forward?
+A. David
+Q. From when did the Spirit of the Lord rush upon David?
+A. from that day forward
+Q. Who rose up and went to Ramah?
 A. Samuel
+Q. Where did Samuel go?
+A. Ramah
 
 16:14
 Q. Who departed from Saul?
 A. the Spirit of the Lord
+Q. From whom did the Spirit of the Lord depart?
+A. Saul
+Q. Whose Spirit departed from Saul?
+A. God
 Q. What tormented Saul?
-A. a harmful spirit from the Lord
+A. a harmful spirit from God
+Q. From whom was the harmful spirit that tormented Saul?
+A. God
 
 16:15
-SitQ. Who to whom, “Behold now, a harmful spirit from God is tormenting you.”?
-A. Saul’s servants to Saul.
-Q. What is tormenting Saul?
+SitQ. Who to whom, “Behold now, a harmful spirit from God is tormenting you.”
+A. Saul's servants to Saul.
+Q. What did Saul's servants say is tormenting Saul?
 A. a harmful spirit from God
+Q. Whom did Saul's servants say a harmful spirit from God is tormenting?
+A. Saul
+Q. What did Saul's servants say was from God?
+A. the harmful spirit that is tormenting Saul
 
 16:16
-Q. What should Saul’s servants seek out?
+SitQ. Who to whom, “Let our lord now command your servants who are before you to seek out a man who is skillful in playing the lyre, and when the harmful spirit from God is upon you, he will play it, and you will be well.”
+A. Saul's servants to Saul.
+Q. Whom did Saul's servants say Saul should command to seek out a man who is skillful in playing the lyre?
+A. Saul's servants who are before him
+Q. What did Saul's servants say should be sought out?
 A. a man who is skillful in playing the lyre
-Q. What will the man do when the harmful spirit from God is upon Saul?
+Q. In playing what did Saul's servants say the man should be skillful?
+A. the lyre
+Q. What did Saul's servants say the man would do when the harmful spirit from God is upon Saul?
 A. play the lyre
-Q. How will Saul be when the man plays the lyre?
+Q. When did Saul's servants say the man would play the lyre?
+A. when the harmful spirit from God is upon Saul
+Q. How did Saul's servants say Saul would be when the man plays the lyre?
 A. well
 
 16:17
-SitQ. Who to whom, “Provide for me a man who can play well and bring him to me.”?
+SitQ. Who to whom, “Provide for me a man who can play well and bring him to me.”
 A. Saul to his servants.
-Q. What kind of man did Saul ask his servants to provide?
+Q. What did Saul say his servants should provide for him?
 A. a man who can play well
+Q. What did Saul say his servants should do with the man who can play well?
+A. bring him to Saul
+Q. What did Saul say the man should be able to do?
+A. play well
 
 16:18
-SitQ. Who said it, “Behold, I have seen a son of Jesse the Bethlehemite, who is skillful in playing, a man of valor, a man of war, prudent in speech, and a man of good presence, and the Lord is with him.”?
-A. the young men.
-Q. Who is skillful in playing?
+SitQ. Who to whom, “Behold, I have seen a son of Jesse the Bethlehemite, who is skillful in playing, a man of valor, a man of war, prudent in speech, and a man of good presence, and the Lord is with him.”
+A. One of the young men to Saul.
+Q. What did one of the young men say he had seen?
 A. a son of Jesse the Bethlehemite
-Q. Who is a man of valor?
-A. a son of Jesse the Bethlehemite
-Q. Who is a man of war?
-A. a son of Jesse the Bethlehemite
-Q. Who is prudent in speech?
-A. a son of Jesse the Bethlehemite
-Q. Who is a man of good presence?
-A. a son of Jesse the Bethlehemite
-Q. Who is the Lord with?
-A. a son of Jesse the Bethlehemite
+Q. Whose son did one of the young men say he had seen?
+A. Jesse the Bethlehemite
+Q. What five things did one of the young men say David is?
+A. skillful in playing, a man of valor, a man of war, prudent in speech, and a man of good presence
+Q. Who did one of the young men say is skillful in playing, a man of valor, a man of war, prudent in speech, and a man of good presence?
+A. David, a son of Jesse the Bethlehemite
+Q. In what did one of the young men say David is prudent?
+A. speech
+Q. Who did one of the young men say is with David?
+A. God
+Q. With whom did one of the young men say God is?
+A. David
 
 16:19
-SitQ. Who said it, “Send me David your son, who is with the sheep.”?
-A. Saul.
+SitQ. Who to whom, “Send me David your son, who is with the sheep.”
+A. Saul to Jesse.
 Q. Who sent messengers to Jesse?
 A. Saul
 Q. What did Saul send to Jesse?
 A. messengers
 Q. To whom did Saul send messengers?
 A. Jesse
+Q. Whom did Saul say Jesse should send to Saul?
+A. David, Jesse's son who is with the sheep
+Q. Who did Saul say is with the sheep?
+A. David
 
 16:20
 Q. Who took a donkey laden with bread and a skin of wine and a young goat?
 A. Jesse
-Q. Who sent them by David his son to Saul?
+Q. Who sent the donkey laden with bread, the skin of wine, and the young goat to Saul by David?
 A. Jesse
-Q. What 3 things did Jesse take?
+Q. By whom did Jesse send the donkey laden with bread, the skin of wine, and the young goat to Saul?
+A. David
+Q. To whom did Jesse send the donkey laden with bread, the skin of wine, and the young goat by David?
+A. Saul
+Q. What three things did Jesse take?
 A. a donkey laden with bread and a skin of wine and a young goat
 
 16:21
 Q. Who came to Saul and entered his service?
 A. David
+Q. To whom did David come?
+A. Saul
+Q. Whose service did David enter?
+A. Saul's
+Q. Who loved David greatly?
+A. Saul
+Q. Whom did Saul love greatly?
+A. David
 Q. Who became Saul's armor-bearer?
 A. David
+Q. Whose armor-bearer did David become?
+A. Saul
 
 16:22
-SitQ. Who to whom, “Let David remain in my service, for he has found favor in my sight.”?
+SitQ. Who to whom, “Let David remain in my service, for he has found favor in my sight.”
 A. Saul to Jesse.
-Q. Who asked Jesse to let David remain in his service?
-A. Saul
-Q. Who did Saul ask Jesse to let remain in his service?
+Q. Whom did Saul say Jesse should let remain in Saul's service?
 A. David
-Q. What did Saul ask Jesse to let David do?
+Q. What did Saul say David should do?
 A. remain in Saul's service
-Q. David found favor in whose sight?
-A. Saul
-Q. Who had found favor in Saul's sight?
+Q. Why did Saul say David should remain in his service?
+A. because David has found favor in Saul's sight
+Q. Who did Saul say has found favor in his sight?
 A. David
 
 16:23
+Q. Who took the lyre and played it with his hand?
+A. David
+Q. What did David take?
+A. the lyre
+Q. With what did David play the lyre?
+A. his hand
+Q. When did David take the lyre and play it?
+A. whenever the harmful spirit from God was upon Saul
 Q. Who was refreshed?
 A. Saul
 Q. Who was well?
 A. Saul
 Q. What departed from Saul?
 A. the harmful spirit
+Q. From whom did the harmful spirit depart?
+A. Saul

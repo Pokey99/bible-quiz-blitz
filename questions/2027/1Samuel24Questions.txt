@@ -4,42 +4,64 @@ MANUAL REVIEW: Check every footnote question for legibility and understandabilit
 Chapter 24
 
 24:1
-Q. From following whom had Saul returned when he learned David's location?
+Q. From following whom did Saul return?
 A. the Philistines
-Q. In what wilderness was David when Saul received the report?
+Q. Who returned from following the Philistines?
+A. Saul
+Q. Who was told that David was in the wilderness of Engedi?
+A. Saul
+Q. What was Saul told about David?
+A. that he was in the wilderness of Engedi
+Q. Saul was told that David was in what wilderness?
 A. the wilderness of Engedi
 
 24:2
-Q. How many chosen men did Saul take to seek David and his men?
+Q. Who took three thousand chosen men out of all Israel?
+A. Saul
+Q. How many chosen men did Saul take out of all Israel?
 A. three thousand
 Q. From among whom did Saul take three thousand chosen men?
 A. all Israel
-Q. Whom did Saul seek with his three thousand chosen men?
-A. David and his men
+Q. Whom did Saul go to seek with the three thousand chosen men?
+A. David and David's men
 Q. Where did Saul go to seek David and his men?
-A. in front of the Wildgoats’ Rocks
+A. in front of the Wildgoats' Rocks
+Q. Who went to seek David and David's men?
+A. Saul
 
 24:3
-Q. To what did Saul come by the way where there was a cave?
+Q. What did Saul come to by the way?
 A. the sheepfolds
+Q. What was there where Saul came to the sheepfolds by the way?
+A. a cave
+Q. Who went into the cave to relieve himself?
+A. Saul
 Q. Why did Saul go into the cave?
 A. to relieve himself
 Q. Who were sitting in the innermost parts of the cave?
-A. David and his men
+A. David and David's men
 Q. Where in the cave were David and his men sitting?
 A. the innermost parts
-FQ. What expression can mean relieve himself?
+Q. What were David and his men doing in the innermost parts of the cave?
+A. sitting
+FQ. What is Hebrew for “relieve himself”?
 A. cover his feet
-FQ. What can cover his feet mean?
+FQ. What is “cover his feet” Hebrew for?
 A. relieve himself
 
 24:4
 SitQ. Who to whom, “Here is the day of which the Lord said to you, ‘Behold, I will give your enemy into your hand, and you shall do to him as it shall seem good to you.’”
-A. the men of David to David.
+A. David's men to David.
+SitQ. Who to whom, “Behold, I will give your enemy into your hand, and you shall do to him as it shall seem good to you.”
+A. God to David.
+Q. What did David's men say God had said he would give into David's hand?
+A. David's enemy
+Q. What did David's men say God had said David would do to his enemy?
+A. as it shall seem good to David
 Q. What did David cut off from Saul's robe?
 A. a corner
 Q. From whose robe did David cut off a corner?
-A. Saul’s
+A. Saul's
 Q. How did David cut off a corner of Saul's robe?
 A. stealthily
 Q. Who arose and stealthily cut off a corner of Saul's robe?
@@ -47,41 +69,63 @@ A. David
 
 24:5
 Q. What struck David after he cut off a corner of Saul's robe?
-A. David’s heart
+A. David's heart
 Q. Why did David's heart strike him?
-A. because he had cut off a corner of Saul’s robe
+A. because David had cut off a corner of Saul's robe
 
 24:6
 SitQ. Who to whom, “The Lord forbid that I should do this thing to my lord, the Lord’s anointed, to put out my hand against him, seeing he is the Lord’s anointed.”
-A. David to his men.
-Q. Who was the Lord's anointed against whom David would not put out his hand?
+A. David to David's men.
+Q. Who did David say was God's anointed?
 A. Saul
-Q. Why would David not put out his hand against Saul?
-A. seeing he is the Lord’s anointed
+Q. Against whom did David say he should not put out his hand?
+A. Saul
+Q. Why did David say he should not put out his hand against Saul?
+A. because Saul was God's anointed
+Q. Whose anointed did David say Saul was?
+A. God's
+Q. What did David say God should forbid?
+A. that David should put out his hand against Saul
 
 24:7
-Q. Who persuaded his men not to attack Saul?
+Q. Whom did David persuade with his words?
+A. David's men
+Q. Who did not permit David's men to attack Saul?
 A. David
 Q. Whom did David not permit his men to attack?
 A. Saul
+Q. What did David not permit his men to do to Saul?
+A. attack him
 Q. Who rose up and left the cave and went on his way?
 A. Saul
+Q. What did Saul leave as he went on his way?
+A. the cave
 
 24:8
 SitQ. Who to whom, “My lord the king!”
 A. David to Saul.
-Q. Who arose and went out of the cave after Saul?
+Q. Who also arose and went out of the cave afterward?
+A. David
+Q. Whom did David call after as he went out of the cave?
+A. Saul
+Q. Who looked behind him when David called after Saul?
+A. Saul
+Q. Who bowed when Saul looked behind him?
 A. David
 Q. How did David bow when Saul looked behind him?
-A. with his face to the earth
+A. with David's face to the earth
 Q. What did David pay to Saul after bowing?
 A. homage
 
 24:9
 SitQ. Who to whom, “Why do you listen to the words of men who say, ‘Behold, David seeks your harm’?”
 A. David to Saul.
-Q. Whose harm did the men accuse David of seeking?
+SitQ. Who to whom, “Behold, David seeks your harm.”
+A. the men to Saul.
+Q. Whose harm do men say David seeks?
 A. Saul's
+Q. Who do men say seeks Saul's harm?
+A. David
 
 24:10
 SitQ. Who to whom, “Behold, this day your eyes have seen how the Lord gave you today into my hand in the cave.”
@@ -90,12 +134,24 @@ SitQ. Who to whom, “And some told me to kill you, but I spared you.”
 A. David to Saul.
 SitQ. Who to whom, “I said, ‘I will not put out my hand against my lord, for he is the Lord’s anointed.’”
 A. David to Saul.
-Q. Where had the Lord given Saul into David's hand?
+SitQ. Who said it, “I will not put out my hand against my lord, for he is the Lord’s anointed.”
+A. David.
+Q. Who did David say gave Saul into David's hand in the cave?
+A. God
+Q. Where did David say God had given Saul into David's hand?
 A. in the cave
-Q. Whom did David spare despite being urged to kill him?
+Q. Whom did David say some told him to kill?
 A. Saul
-Q. Who spared Saul in the cave?
-A. David
+Q. Whose eyes had seen how God gave Saul into David's hand?
+A. Saul's
+Q. When did David say God had given Saul into David's hand?
+A. today
+Q. What did David say he did instead of killing Saul?
+A. spared him
+Q. Against whom did David say he would not put out his hand?
+A. Saul
+Q. Why did David say he would not put out his hand against Saul?
+A. because Saul is God's anointed
 
 24:11
 SitQ. Who to whom, “See, my father, see the corner of your robe in my hand.”
@@ -104,30 +160,48 @@ SitQ. Who to whom, “For by the fact that I cut off the corner of your robe and
 A. David to Saul.
 SitQ. Who to whom, “I have not sinned against you, though you hunt my life to take it.”
 A. David to Saul.
-Q. What did David hold in his hand as evidence that he had spared Saul?
+Q. What did David tell Saul to see in David's hand?
 A. the corner of Saul's robe
-Q. What two things did David deny were in his hands?
+Q. What two things did David say were not in his hands?
 A. wrong or treason
-Q. Whose life was Saul hunting to take?
+Q. In whose hands did David say there was no wrong or treason?
+A. David's
+Q. By what did David say Saul might know that there was no wrong or treason in David's hands?
+A. that David cut off the corner of Saul's robe and did not kill Saul
+Q. Against whom did David say he had not sinned?
+A. Saul
+Q. Who did David say was hunting his life?
+A. Saul
+Q. Whose life did David say Saul was hunting?
 A. David's
 
 24:12
 SitQ. Who to whom, “May the Lord judge between me and you, may the Lord avenge me against you, but my hand shall not be against you.”
 A. David to Saul.
-Q. Whom did David call upon to judge between himself and Saul?
-A. the Lord
-Q. Whose hand would not be against Saul?
+Q. Whom did David ask to judge between himself and Saul?
+A. God
+Q. Whom did David ask to avenge him against Saul?
+A. God
+Q. Whose hand did David say would not be against Saul?
 A. David's
+Q. Against whom did David say his hand would not be?
+A. Saul
 
 24:13
 SitQ. Who to whom, “As the proverb of the ancients says, ‘Out of the wicked comes wickedness.’”
 A. David to Saul.
+SitQ. Who said it, “Out of the wicked comes wickedness.”
+A. the ancients.
 SitQ. Who to whom, “But my hand shall not be against you.”
 A. David to Saul.
-Q. Out of whom comes wickedness, according to the proverb David used?
+Q. What does the proverb of the ancients say comes out of the wicked?
+A. wickedness
+Q. Out of whom does the proverb of the ancients say wickedness comes?
 A. the wicked
 Q. Whose proverb did David use about wickedness coming out of the wicked?
 A. the ancients
+Q. What did David say would not be against Saul?
+A. David's hand
 
 24:14
 SitQ. Who to whom, “After whom has the king of Israel come out?”
@@ -138,15 +212,25 @@ SitQ. Who to whom, “After a dead dog!”
 A. David to Saul.
 SitQ. Who to whom, “After a flea!”
 A. David to Saul.
-Q. To what two creatures did David compare himself as the object of Saul's pursuit?
+Q. After what two creatures did David say the king of Israel had come out?
 A. a dead dog and a flea
+Q. Who did David say had come out after a dead dog and a flea?
+A. Saul
 
 24:15
 SitQ. Who to whom, “May the Lord therefore be judge and give sentence between me and you, and see to it and plead my cause and deliver me from your hand.”
 A. David to Saul.
-Q. Whom did David call upon to plead his cause and deliver him from Saul's hand?
-A. the Lord
-Q. From whose hand did David seek deliverance?
+Q. Whom did David ask to be judge and give sentence between David and Saul?
+A. God
+Q. Whom did David ask to plead his cause and deliver him from Saul's hand?
+A. God
+Q. Between whom did David ask God to be judge and give sentence?
+A. David and Saul
+Q. What did David ask God to plead?
+A. David's cause
+Q. Whom did David ask God to deliver from Saul's hand?
+A. David
+Q. From whose hand did David ask to be delivered?
 A. Saul's
 
 24:16
@@ -154,61 +238,83 @@ SitQ. Who to whom, “Is this your voice, my son David?”
 A. Saul to David.
 Q. Who lifted up his voice and wept after David finished speaking?
 A. Saul
+Q. Who had finished speaking to Saul before Saul wept?
+A. David
 Q. What did Saul do after lifting up his voice?
 A. wept
 
 24:17
 SitQ. Who to whom, “You are more righteous than I, for you have repaid me good, whereas I have repaid you evil.”
 A. Saul to David.
-Q. Who was more righteous than Saul, according to Saul's admission?
+Q. Who did Saul say was more righteous than Saul?
 A. David
-Q. What had David repaid Saul?
+Q. Than whom did Saul say David was more righteous?
+A. Saul
+Q. What did Saul say David had repaid him?
 A. good
-Q. What had Saul repaid David?
+Q. What did Saul say he had repaid David?
 A. evil
 
 24:18
 SitQ. Who to whom, “And you have declared this day how you have dealt well with me, in that you did not kill me when the Lord put me into your hands.”
 A. Saul to David.
-Q. How had David dealt well with Saul when the Lord put Saul into his hands?
+Q. In what way did Saul say David had dealt well with him?
 A. David did not kill Saul
-Q. Who had put Saul into David's hands?
-A. the Lord
+Q. When did Saul say David did not kill him?
+A. when God put Saul into David's hands
+Q. Who did Saul say put him into David's hands?
+A. God
 
 24:19
 SitQ. Who to whom, “For if a man finds his enemy, will he let him go away safe?”
 A. Saul to David.
 SitQ. Who to whom, “So may the Lord reward you with good for what you have done to me this day.”
 A. Saul to David.
-Q. With what did Saul wish the Lord to reward David?
+Q. Who did Saul say may reward David with good?
+A. God
+Q. With what did Saul say God may reward David?
 A. good
-Q. Why did Saul wish the Lord to reward David with good?
-A. for what you have done to me this day
+Q. For what did Saul say God may reward David with good?
+A. for what David has done to Saul this day
 
 24:20
 SitQ. Who to whom, “And now, behold, I know that you shall surely be king, and that the kingdom of Israel shall be established in your hand.”
 A. Saul to David.
 Q. Who did Saul know would surely be king?
 A. David
+Q. What did Saul say David would surely be?
+A. king
 Q. What kingdom would be established in David's hand?
 A. the kingdom of Israel
+Q. In whose hand did Saul say the kingdom of Israel would be established?
+A. David's
 
 24:21
 SitQ. Who to whom, “Swear to me therefore by the Lord that you will not cut off my offspring after me, and that you will not destroy my name out of my father’s house.”
 A. Saul to David.
 Q. By whom did Saul ask David to swear?
-A. the Lord
-Q. Whose offspring was David not to cut off after Saul?
-A. Saul's
-Q. What was David not to destroy out of Saul's father's house?
+A. God
+Q. What two things did Saul ask David to swear he would not do?
+A. cut off Saul's offspring after Saul and destroy Saul's name out of Saul's father's house
+Q. What did Saul ask David to swear he would not cut off?
+A. Saul's offspring after Saul
+Q. What did Saul ask David to swear he would not destroy out of Saul's father's house?
 A. Saul's name
+Q. Out of what house did Saul ask David to swear he would not destroy Saul's name?
+A. Saul's father's house
 
 24:22
-Q. Who swore to Saul concerning Saul's offspring and name?
+Q. Who swore to Saul?
 A. David
-Q. To whom did David swear concerning his offspring and name?
+Q. What did David swear to Saul?
+A. that he would not cut off Saul's offspring after Saul and would not destroy Saul's name out of Saul's father's house
+Q. To whom did David swear?
 A. Saul
 Q. Where did Saul go after David swore to him?
 A. home
+Q. Who went home after David swore to Saul?
+A. Saul
+Q. Who went up to the stronghold?
+A. David and David's men
 Q. Where did David and his men go after David swore to Saul?
 A. up to the stronghold
