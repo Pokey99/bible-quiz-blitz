@@ -6,9 +6,11 @@ Chapter 23
 23:1
 Q. Against what city were the Philistines fighting?
 A. Keilah
-Q. What were the Philistines robbing at Keilah?
+Q. What were the Philistines robbing?
 A. the threshing floors
-Q. Who were fighting against Keilah and robbing the threshing floors?
+Q. Who was fighting against Keilah?
+A. the Philistines
+Q. Who was robbing the threshing floors?
 A. the Philistines
 
 23:2
@@ -17,88 +19,134 @@ A. David to God.
 SitQ. Who to whom, “Go and attack the Philistines and save Keilah.”
 A. God to David.
 Q. Of whom did David inquire about attacking the Philistines?
-A. the Lord
-Q. Whom was David instructed to attack?
+A. God
+Q. Whom did God tell David to go and attack?
 A. the Philistines
-Q. What city was David instructed to save?
+Q. What city did God tell David to save?
 A. Keilah
 
 23:3
 SitQ. Who to whom, “Behold, we are afraid here in Judah; how much more then if we go to Keilah against the armies of the Philistines?”
 A. David's men to David.
-Q. Where were David's men already afraid?
-A. Judah
-Q. Against whose armies were David's men afraid to go at Keilah?
+Q. Where were David's men afraid?
+A. in Judah
+Q. What did David's men say they were in Judah?
+A. afraid
+Q. To what city did David's men say they would go against the armies of the Philistines?
+A. Keilah
+Q. Against whose armies did David's men say they would go to Keilah?
 A. the Philistines
 
 23:4
 SitQ. Who to whom, “Arise, go down to Keilah, for I will give the Philistines into your hand.”
 A. God to David.
-Q. Where was David instructed to go down?
+Q. Whom did David inquire of again?
+A. God
+Q. Who answered David?
+A. God
+Q. To what city did God tell David to go down?
 A. Keilah
+Q. Why did God tell David to go down to Keilah?
+A. because God would give the Philistines into David's hand
 Q. Whom would God give into David's hand?
 A. the Philistines
 Q. Into whose hand would God give the Philistines?
 A. David's
 
 23:5
-Q. Who went to Keilah and fought with the Philistines?
+Q. Who went to Keilah?
 A. David and his men
-Q. What did David and his men bring away from the Philistines?
-A. their livestock
-Q. With what did David and his men strike the Philistines?
-A. a great blow
+Q. To what city did David and his men go?
+A. Keilah
+Q. Whom did David and his men fight with?
+A. the Philistines
+Q. What did David and his men bring away?
+A. the Philistines' livestock
+Q. Whose livestock did David and his men bring away?
+A. the Philistines'
+Q. How did David and his men strike the Philistines?
+A. with a great blow
+Q. Whom did David and his men strike with a great blow?
+A. the Philistines
 Q. Whom did David save?
 A. the inhabitants of Keilah
 Q. Who saved the inhabitants of Keilah?
 A. David
 
 23:6
-Q. Who fled to David at Keilah with an ephod in his hand?
-A. Abiathar the son of Ahimelech
+Q. Who had fled to David to Keilah?
+A. Abiathar
 Q. Whose son was Abiathar?
 A. Ahimelech's
+Q. Who was the son of Ahimelech who fled to David?
+A. Abiathar
+Q. Who had come down with an ephod in his hand?
+A. Abiathar
+Q. Whom had Abiathar fled to?
+A. David
 Q. What did Abiathar have in his hand when he came down to David?
 A. an ephod
-Q. Where did Abiathar flee to David?
+Q. To what city had Abiathar fled to David?
 A. Keilah
 
 23:7
 SitQ. Who said it, “God has given him into my hand, for he has shut himself in by entering a town that has gates and bars.”
 A. Saul.
-Q. What town had David entered when Saul thought David had shut himself in?
-A. Keilah
-Q. What two features of the town made Saul think David had shut himself in?
-A. gates and bars
-Q. Into whose hand did Saul believe God had given David?
+Q. Who was told that David had come to Keilah?
+A. Saul
+Q. Who had come to Keilah?
+A. David
+Q. Who did Saul say had given David into his hand?
+A. God
+Q. Into whose hand did Saul say God had given David?
 A. Saul's
+Q. Who did Saul say had shut himself in by entering a town that has gates and bars?
+A. David
+Q. What did Saul say the town that David entered had?
+A. gates and bars
+Q. How did Saul say David had shut himself in?
+A. by entering a town that has gates and bars
 
 23:8
-Q. Who summoned all the people to war to besiege David and his men?
+Q. Who summoned all the people to war?
 A. Saul
 Q. Whom did Saul summon to war?
 A. all the people
-Q. Where did Saul intend to go down to besiege David and his men?
+Q. To what did Saul summon all the people?
+A. war
+Q. To what city did Saul summon all the people to go down?
 A. Keilah
-Q. Whom did Saul intend to besiege at Keilah?
+Q. Whom did Saul summon all the people to besiege?
 A. David and his men
 
 23:9
 SitQ. Who to whom, “Bring the ephod here.”
 A. David to Abiathar the priest.
-Q. Who knew that Saul was plotting harm against him?
+Q. Who knew that Saul was plotting harm?
+A. David
+Q. Whom was Saul plotting harm against?
 A. David
 Q. Who was plotting harm against David?
 A. Saul
-Q. What was Abiathar the priest to bring to David?
+Q. What was Saul plotting against David?
+A. harm
+Q. What did David tell Abiathar the priest to bring?
 A. the ephod
 
 23:10
 SitQ. Who to whom, “O Lord, the God of Israel, your servant has surely heard that Saul seeks to come to Keilah, to destroy the city on my account.”
 A. David to God.
-Q. Who sought to come to Keilah to destroy the city on David's account?
+Q. What did David say he had surely heard about Saul?
+A. that Saul seeks to come to Keilah, to destroy the city on David's account
+Q. Who did David say sought to come to Keilah?
 A. Saul
-Q. On whose account did Saul seek to destroy Keilah?
+Q. To what city did David say Saul sought to come?
+A. Keilah
+Q. What did David say Saul sought to destroy by coming to Keilah?
+A. the city
+Q. Why did David say Saul sought to come to Keilah?
+A. to destroy the city on David's account
+Q. On whose account did David say Saul sought to destroy the city of Keilah?
 A. David's
 
 23:11
@@ -110,38 +158,62 @@ SitQ. Who to whom, “O Lord, the God of Israel, please tell your servant.”
 A. David to God.
 SitQ. Who to whom, “He will come down.”
 A. God to David.
-Q. Who would come down to Keilah, according to God's answer?
+Q. Who did God say would come down?
 A. Saul
+Q. What did David ask God about the men of Keilah?
+A. whether the men of Keilah would surrender David into Saul's hand
+Q. What did David ask God about Saul?
+A. whether Saul would come down
 
 23:12
 SitQ. Who to whom, “Will the men of Keilah surrender me and my men into the hand of Saul?”
 A. David to God.
 SitQ. Who to whom, “They will surrender you.”
 A. God to David.
-Q. Who would surrender David and his men into Saul's hand?
+Q. What did David ask God about the men of Keilah?
+A. whether the men of Keilah would surrender David and his men into the hand of Saul
+Q. Who did God say would surrender David?
 A. the men of Keilah
-Q. Into whose hand would the men of Keilah surrender David and his men?
-A. Saul's
+Q. What did God say the men of Keilah would do?
+A. surrender David
 
 23:13
-Q. About how many men were with David when they arose and departed from Keilah?
+Q. About how many were David and his men?
 A. about six hundred
-Q. From what town did David and his men depart?
+Q. From where did David and his men depart?
 A. Keilah
-Q. Who gave up the expedition when told David had escaped from Keilah?
+Q. Where did David and his men go?
+A. wherever they could go
+Q. Who arose and departed from Keilah?
+A. David and his men
+Q. Who was told that David had escaped from Keilah?
 A. Saul
-Q. Why did Saul give up the expedition to Keilah?
-A. David had escaped from Keilah
+Q. What did Saul do when he was told that David had escaped from Keilah?
+A. he gave up the expedition
+Q. Who gave up the expedition?
+A. Saul
 
 23:14
-Q. Where did David remain while Saul sought him every day?
+Q. Who remained in the strongholds in the wilderness?
+A. David
+Q. Where did David remain?
 A. in the strongholds in the wilderness, in the hill country of the wilderness of Ziph
+Q. In the hill country of what wilderness did David remain?
+A. the wilderness of Ziph
+Q. Who sought David every day?
+A. Saul
 Q. How often did Saul seek David?
 A. every day
 Q. Who did not give David into Saul's hand?
 A. God
+Q. Into whose hand did God not give David?
+A. Saul's
 
 23:15
+Q. Who saw that Saul had come out to seek his life?
+A. David
+Q. Who had come out to seek David's life?
+A. Saul
 Q. Whose life had Saul come out to seek?
 A. David's
 Q. Where in the wilderness of Ziph was David?
@@ -150,8 +222,14 @@ Q. In what wilderness was David at Horesh?
 A. the wilderness of Ziph
 
 23:16
-Q. Who rose and went to David at Horesh and strengthened his hand in God?
-A. Jonathan, Saul’s son
+Q. Who rose and went to David at Horesh?
+A. Jonathan
+Q. Whose son was Jonathan?
+A. Saul's
+Q. Who strengthened David's hand in God?
+A. Jonathan
+Q. To whom did Jonathan go at Horesh?
+A. David
 Q. Where did Jonathan go to David?
 A. Horesh
 Q. Whose hand did Jonathan strengthen in God?
@@ -166,62 +244,100 @@ SitQ. Who to whom, “You shall be king over Israel, and I shall be next to you.
 A. Jonathan to David.
 SitQ. Who to whom, “Saul my father also knows this.”
 A. Jonathan to David.
-Q. Whose hand would not find David, according to Jonathan's assurance?
+Q. What did Jonathan tell David not to do?
+A. fear
+Q. Why did Jonathan tell David not to fear?
+A. because the hand of Saul, Jonathan's father, would not find David
+Q. Whose hand did Jonathan say would not find David?
 A. Saul's
-Q. Who would be king over Israel, according to Jonathan?
+Q. Whom did Jonathan say Saul's hand would not find?
 A. David
-Q. Who would be next to David, according to Jonathan?
+Q. Who was Jonathan's father?
+A. Saul
+Q. Who did Jonathan say would be king over Israel?
+A. David
+Q. Over what did Jonathan say David would be king?
+A. Israel
+Q. Who did Jonathan say would be next to David?
 A. Jonathan
+Q. Next to whom did Jonathan say he would be?
+A. David
 
 23:18
-Q. Who made a covenant before the Lord at Horesh?
+Q. Who made a covenant before God?
 A. David and Jonathan
-Q. Before whom did David and Jonathan make their covenant?
-A. the Lord
-Q. Where did David remain after the covenant?
+Q. Before whom did David and Jonathan make a covenant?
+A. God
+Q. What did David and Jonathan make before God?
+A. a covenant
+Q. Who remained at Horesh?
+A. David
+Q. Where did David remain?
 A. Horesh
-Q. Where did Jonathan go after the covenant?
+Q. Who went home?
+A. Jonathan
+Q. Where did Jonathan go?
 A. home
 
 23:19
 SitQ. Who to whom, “Is not David hiding among us in the strongholds at Horesh, on the hill of Hachilah, which is south of Jeshimon?”
 A. the Ziphites to Saul.
-Q. Who went up to Saul at Gibeah to report David's hiding place?
+Q. Who went up to Saul at Gibeah?
 A. the Ziphites
+Q. To whom did the Ziphites go up at Gibeah?
+A. Saul
 Q. Where did the Ziphites go up to Saul?
 A. Gibeah
-Q. At what place were the strongholds where David was hiding, according to the Ziphites?
+Q. Who did the Ziphites say was hiding among them in the strongholds at Horesh?
+A. David
+Q. Among whom did the Ziphites say David was hiding?
+A. the Ziphites
+Q. In the strongholds at what place did the Ziphites say David was hiding?
 A. Horesh
-Q. On what hill was David hiding, according to the Ziphites?
+Q. On what hill did the Ziphites say David was hiding?
 A. the hill of Hachilah
-Q. Where was the hill of Hachilah in relation to Jeshimon?
-A. south of Jeshimon
-Q. What hill was south of Jeshimon?
+Q. What hill is south of Jeshimon?
 A. the hill of Hachilah
+Q. What is the hill of Hachilah south of?
+A. Jeshimon
 
 23:20
 SitQ. Who to whom, “Now come down, O king, according to all your heart’s desire to come down, and our part shall be to surrender him into the king’s hand.”
 A. the Ziphites to Saul.
-Q. Whom did the Ziphites intend to surrender into the king's hand?
+Q. Whom did the Ziphites address as king?
+A. Saul
+Q. What did the Ziphites say was Saul's heart's desire?
+A. to come down
+Q. What did the Ziphites say their part would be?
+A. to surrender David into Saul's hand
+Q. Whom did the Ziphites say they would surrender into Saul's hand?
 A. David
-Q. Into whose hand did the Ziphites intend to surrender David?
-A. the king’s
+Q. Into whose hand did the Ziphites say they would surrender David?
+A. Saul's
 
 23:21
 SitQ. Who to whom, “May you be blessed by the Lord, for you have had compassion on me.”
 A. Saul to the Ziphites.
-Q. Why did Saul wish the Ziphites to be blessed by the Lord?
-A. for you have had compassion on me
+Q. By whom did Saul say the Ziphites might be blessed?
+A. God
+Q. Why did Saul say the Ziphites might be blessed?
+A. because the Ziphites had compassion on Saul
+Q. Who had compassion on Saul?
+A. the Ziphites
+Q. On whom had the Ziphites had compassion?
+A. Saul
 
 23:22
 SitQ. Who to whom, “Go, make yet more sure.”
 A. Saul to the Ziphites.
 SitQ. Who to whom, “Know and see the place where his foot is, and who has seen him there, for it is told me that he is very cunning.”
 A. Saul to the Ziphites.
-Q. What place were the Ziphites to establish more surely for Saul?
-A. the place where his foot is
-Q. How was David described in the report Saul had received?
-A. very cunning
+Q. What did Saul tell the Ziphites to know and see?
+A. the place where David's foot is, and who has seen David there
+Q. What did Saul say he was told about David?
+A. that David is very cunning
+Q. Who did Saul say was very cunning?
+A. David
 
 23:23
 SitQ. Who to whom, “See therefore and take note of all the lurking places where he hides, and come back to me with sure information.”
@@ -230,65 +346,101 @@ SitQ. Who to whom, “Then I will go with you.”
 A. Saul to the Ziphites.
 SitQ. Who to whom, “And if he is in the land, I will search him out among all the thousands of Judah.”
 A. Saul to the Ziphites.
-Q. What were the Ziphites to take note of before returning to Saul?
-A. all the lurking places where he hides
-Q. With what were the Ziphites to return to Saul?
+Q. What did Saul tell the Ziphites to take note of?
+A. all the lurking places where David hides
+Q. With what did Saul tell the Ziphites to come back to him?
 A. sure information
-Q. Among whom would Saul search David out if David was in the land?
+Q. With whom did Saul say he would go?
+A. the Ziphites
+Q. Whom did Saul say he would search out among all the thousands of Judah?
+A. David
+Q. Among what did Saul say he would search David out?
 A. all the thousands of Judah
+Q. Under what condition did Saul say he would search David out among all the thousands of Judah?
+A. if David is in the land
 
 23:24
+Q. Who went to Ziph ahead of Saul?
+A. the Ziphites
 Q. Where did the Ziphites go ahead of Saul?
 A. Ziph
+Q. Ahead of whom did the Ziphites go to Ziph?
+A. Saul
+Q. Who were in the wilderness of Maon?
+A. David and his men
 Q. In what wilderness were David and his men?
 A. the wilderness of Maon
-Q. In what region were David and his men in the wilderness of Maon?
+Q. In what region to the south of Jeshimon were David and his men?
 A. the Arabah
-Q. Where in relation to Jeshimon were David and his men in the Arabah?
-A. to the south of Jeshimon
+Q. In the Arabah to the south of what were David and his men?
+A. Jeshimon
 
 23:25
-Q. Who went to seek David in the wilderness of Maon?
+Q. Who went to seek David?
 A. Saul and his men
-Q. To what did David go down after learning Saul was seeking him?
+Q. Whom did Saul and his men go to seek?
+A. David
+Q. Who went down to the rock?
+A. David
+Q. Who was told that Saul and his men went to seek David?
+A. David
+Q. To what did David go down?
 A. the rock
-Q. In what wilderness did David live after going down to the rock?
+Q. In what wilderness did David live after he went down to the rock?
 A. the wilderness of Maon
-Q. Where did Saul pursue David after hearing where David was?
+Q. Who pursued after David in the wilderness of Maon?
+A. Saul
+Q. Where did Saul pursue David?
 A. the wilderness of Maon
 
 23:26
-Q. Who went on one side of the mountain while David and his men were on the other?
+Q. Who went on one side of the mountain?
 A. Saul
-Q. Who were on the other side of the mountain from Saul?
+Q. Who were on the other side of the mountain?
 A. David and his men
+Q. Who was hurrying to get away from Saul?
+A. David
 Q. From whom was David hurrying to get away?
 A. Saul
+Q. Who were closing in on David and his men?
+A. Saul and his men
 Q. Why were Saul and his men closing in on David and his men?
-A. to capture them
+A. to capture David and his men
 
 23:27
 SitQ. Who to whom, “Hurry and come, for the Philistines have made a raid against the land.”
 A. a messenger to Saul.
-Q. Who had made a raid against the land while Saul pursued David?
-A. the Philistines
-Q. To whom did a messenger come with news of the Philistines' raid?
+Q. Who came to Saul?
+A. a messenger
+Q. To whom did a messenger come?
 A. Saul
+Q. What did the messenger tell Saul to do?
+A. hurry and come
+Q. Who did the messenger say had made a raid against the land?
+A. the Philistines
+Q. Against what did the messenger say the Philistines had made a raid?
+A. the land
+Q. Why did the messenger say Saul was to hurry and come?
+A. because the Philistines had made a raid against the land
 
 23:28
-Q. From pursuing whom did Saul return after the messenger's news?
+Q. Who returned from pursuing after David?
+A. Saul
+Q. From pursuing whom did Saul return?
 A. David
-Q. Against whom did Saul go after leaving his pursuit of David?
+Q. Against whom did Saul go?
 A. the Philistines
-Q. What was the place called where Saul broke off his pursuit of David?
+Q. Who went against the Philistines?
+A. Saul
+Q. What was the place called where Saul returned from pursuing David?
 A. the Rock of Escape
-FQ. What can Rock of Escape also mean?
+FQ. What can “Rock of Escape” also mean?
 A. Rock of Divisions
-FQ. What can Rock of Divisions also mean?
+FQ. What can “Rock of Divisions” also mean?
 A. Rock of Escape
 
 23:29
-Q. Where did David live after going up from the Rock of Escape?
+Q. Where did David go up to live?
 A. the strongholds of Engedi
 Q. Who lived in the strongholds of Engedi?
 A. David

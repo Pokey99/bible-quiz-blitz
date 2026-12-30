@@ -11,11 +11,10 @@
     <link rel="stylesheet" href="./quiz.css">
   </head>
   <body>
-    <a class="skip-link" href="#quiz-panel">Skip to question</a>
+    <a class="skip-link" href="#main">Skip to main content</a>
     <header class="site-header">
       <a class="brand" id="brand-home" href="./" aria-label="Bible Quiz Blitz home">
         <span class="brand-mark" aria-hidden="true"><img src="./icon.svg" alt=""></span>
-        <span>Bible Quiz <span class="brand-accent">Blitz</span></span>
       </a>
       <div class="header-actions">
         <button class="button button-quiet install-button" id="install-button" type="button" hidden>Install app</button>
@@ -25,6 +24,7 @@
           </button>
           <div class="app-menu" id="app-menu" hidden>
             <button type="button" data-panel="setup-panel">Study settings</button>
+            <button type="button" data-panel="keywords-panel">Keywords</button>
             <button type="button" data-panel="history-panel">Practice history</button>
             <div class="theme-setting">
               <span>Appearance</span>
@@ -112,6 +112,7 @@
             </div>
             <p class="field-help" id="available-count" aria-live="polite"></p>
           </fieldset>
+          <button class="button button-secondary view-questions-button" id="view-questions-button" type="button">View question list</button>
 
           <fieldset class="field-group">
             <legend>Session goal</legend>
@@ -144,8 +145,83 @@
           </fieldset>
 
           <p class="form-message" id="form-message" role="status"></p>
-          <button class="button button-primary start-button" type="submit">Apply settings &amp; start <span aria-hidden="true">→</span></button>
+          <div class="setup-actions">
+            <button class="button button-primary start-button" type="submit">Begin flashcards <span aria-hidden="true">→</span></button>
+          </div>
         </form>
+      </section>
+
+      <section class="panel question-list-panel" id="questions-panel" aria-labelledby="question-list-title" hidden>
+        <div class="section-heading">
+          <div>
+            <h2 id="question-list-title" tabindex="-1">Filtered questions</h2>
+          </div>
+          <span class="chapter-stamp" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 7.2c-2-1.6-4.7-2.2-8-1.8v12c3.3-.4 6 .2 8 1.8m0-12c2-1.6 4.7-2.2 8-1.8v12c-3.3-.4-6 .2-8 1.8m0-12v12"></path><path d="M6.5 9.2c1.7 0 3.2.3 4.5 1m7-1c-1.7 0-3.2.3-4.5 1"></path></svg>
+          </span>
+        </div>
+        <p class="question-list-scope" id="question-list-scope"></p>
+        <p class="question-list-count" id="question-list-count" role="status" aria-live="polite"></p>
+        <p class="field-help question-list-help">Grouped by scripture reference, with a space between verses.</p>
+        <button class="button button-secondary question-list-back" id="question-list-back" type="button">Back to study settings</button>
+        <div class="question-list-scroll" role="region" aria-labelledby="question-list-title" tabindex="0">
+          <div class="question-list" id="question-list"></div>
+        </div>
+      </section>
+
+      <section class="panel keywords-panel" id="keywords-panel" aria-labelledby="keywords-title" hidden>
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">The Life of David</p>
+            <h2 id="keywords-title" tabindex="-1">Keywords</h2>
+          </div>
+          <span class="chapter-stamp" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 7.2c-2-1.6-4.7-2.2-8-1.8v12c3.3-.4 6 .2 8 1.8m0-12c2-1.6 4.7-2.2 8-1.8v12c-3.3-.4-6 .2-8 1.8m0-12v12"></path><path d="M6.5 9.2c1.7 0 3.2.3 4.5 1m7-1c-1.7 0-3.2.3-4.5 1"></path></svg>
+          </span>
+        </div>
+        <label class="field keyword-week-field">
+          <span class="field-label">Study week</span>
+          <select id="keyword-week-select" name="keywordWeek"></select>
+        </label>
+        <div class="form-grid keyword-filter-grid">
+          <label class="field">
+            <span class="field-label">Keyword filter</span>
+            <select id="keyword-type-filter" name="keywordType">
+              <option value="both" selected>Both</option>
+              <option value="weekly">Weekly</option>
+              <option value="yearly">Yearly</option>
+            </select>
+          </label>
+          <label class="field">
+            <span class="field-label">Sort</span>
+            <select id="keyword-sort" name="keywordSort">
+              <option value="chronological" selected>Chronological</option>
+              <option value="alphabetical">Alphabetical</option>
+            </select>
+          </label>
+        </div>
+        <p class="field-help keyword-legend">Chronological follows the source document. Underlined keywords are key for the year.</p>
+        <button class="button button-secondary view-keywords-button" id="view-keywords-button" type="button">View keywords list</button>
+        <p class="keyword-list-count" id="keyword-list-count" role="status" aria-live="polite"></p>
+        <div class="keyword-list-scroll" role="region" aria-label="Keywords for selected week" tabindex="0">
+          <ul class="keyword-list" id="keyword-list"></ul>
+        </div>
+      </section>
+
+      <section class="panel keyword-document-panel" id="keyword-document-panel" aria-labelledby="keyword-document-title" hidden>
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Original scripture</p>
+            <h2 id="keyword-document-title" tabindex="-1"></h2>
+          </div>
+          <span class="chapter-stamp" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 7.2c-2-1.6-4.7-2.2-8-1.8v12c3.3-.4 6 .2 8 1.8m0-12c2-1.6 4.7-2.2 8-1.8v12c-3.3-.4-6 .2-8 1.8m0-12v12"></path><path d="M6.5 9.2c1.7 0 3.2.3 4.5 1m7-1c-1.7 0-3.2.3-4.5 1"></path></svg>
+          </span>
+        </div>
+        <p class="keyword-text-overview" id="keyword-text-overview"></p>
+        <button class="button button-secondary keyword-document-back" id="keyword-document-back" type="button">Back to keywords</button>
+        <p class="form-message" id="keyword-document-status" role="status"></p>
+        <article class="keyword-scripture-content" id="keyword-scripture-content"></article>
       </section>
 
       <section class="panel quiz-panel" id="quiz-panel" aria-labelledby="quiz-heading" hidden>

@@ -2,11 +2,12 @@
 
 A mobile-friendly Bible quiz flash-card PWA built with static HTML, CSS, and JavaScript. It can be hosted on GitHub Pages and does not require a backend. The interface uses a black, white, and sky-blue palette, with light, dark, and system appearance options. The slogan is "Know God's word. Know God."
 
-On opening, the app starts a continuous shuffled session across all chapters in the newest available year. Use the vertical menu to change year, chapter/week filters, question types, session goal, or appearance, or to open practice history. The logo returns to the default continuous session.
+On opening, the app starts continuous flashcards for all chapters and question types in the newest available year. Use the vertical menu to open Study settings, Keywords, Practice history, or appearance settings. The icon-only open Bible logo returns to the default flashcards. The Keywords page shows the original weekly keyword chips and can filter weekly, yearly, or both, with chronological or alphabetical sorting. “View keywords list” opens the selected week’s formatted scripture in-app, with a text-range overview and a Back button. Bold and underlined text preserves the supplied document’s annual emphasis.
 
 ## Current study material
 
-The 2027 Life of David set contains 1 Samuel chapters 16–25, stored as one `.txt` file per chapter under `questions/2027/`. The eight study-week ranges are configured in the app. Weeks 1–3 overlap the currently supplied chapters; Weeks 4–8 will become available as their chapter files are added.
+The 2027 Life of David set currently contains 1 Samuel chapters 16–31, 2 Samuel chapters 1–12, and 1 Kings chapters 1–2, stored as one `.txt` file per chapter under `questions/2027/`. The chapter and week selectors are populated from all registered files, and all eight configured study weeks have question files available.
+Weekly and annual keywords extracted from the provided Word documents are stored in `keywords/2027.json`.
 
 ## GitHub Pages
 
@@ -38,7 +39,7 @@ The 2027 week ranges are:
 7. 2 Samuel 8–12
 8. 1 Kings 1:28–2
 
-Selecting a week filters questions by their chapter and verse headings. The prior-material checkbox includes the selected week and all earlier weeks. Weeks 4–8 are marked as not implemented until their chapter files are added.
+Selecting a week filters questions by their chapter and verse headings. The prior-material checkbox includes the selected week and all earlier weeks. A week can be selected alongside any chapter containing questions in that week, including the chapter 22 split between Weeks 2 and 3.
 
 Each text file uses a book name, a `Chapter N` heading, verse headings such as `16:1`, and question/answer pairs:
 

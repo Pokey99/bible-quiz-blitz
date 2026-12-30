@@ -4,28 +4,40 @@ MANUAL REVIEW: Check every footnote question for legibility and understandabilit
 Chapter 25
 
 25:1
-Q. Who died and was mourned by all Israel?
+Q. Who died?
 A. Samuel
 Q. Who assembled and mourned for Samuel?
 A. all Israel
+Q. Who buried Samuel?
+A. all Israel
 Q. Where was Samuel buried?
 A. in his house at Ramah
-Q. At what place was Samuel's house where he was buried?
+Q. Where was Samuel's house?
 A. Ramah
-Q. To what wilderness did David go down after Samuel's death?
+Q. Who rose and went down to the wilderness of Paran?
+A. David
+Q. To what wilderness did David go down?
 A. the wilderness of Paran
 
 25:2
-Q. In what place was Nabal, whose business was in Carmel?
+Q. Where was Nabal, whose business was in Carmel?
 A. Maon
 Q. Where was Nabal's business?
 A. Carmel
+Q. Who was very rich?
+A. Nabal
 Q. How many sheep did Nabal have?
-A. three thousand sheep
+A. three thousand
 Q. How many goats did Nabal have?
-A. a thousand goats
+A. a thousand
 Q. Where was Nabal shearing his sheep?
 A. Carmel
+Q. What was Nabal doing in Carmel?
+A. shearing his sheep
+Q. What did Nabal have three thousand of?
+A. sheep
+Q. What did Nabal have a thousand of?
+A. goats
 
 25:3
 Q. What was the name of the rich man who was shearing his sheep?
@@ -38,11 +50,13 @@ Q. What two descriptions were given of Abigail?
 A. discerning and beautiful
 Q. Who was discerning and beautiful?
 A. Abigail
-Q. What two descriptions were given of Nabal's behavior?
+Q. What two descriptions were given of Nabal?
 A. harsh and badly behaved
 Q. Who was harsh and badly behaved?
 A. Nabal
-Q. Of what people was Nabal?
+Q. Who was a Calebite?
+A. Nabal
+Q. What was Nabal besides harsh and badly behaved?
 A. a Calebite
 
 25:4
@@ -50,14 +64,16 @@ Q. Who heard in the wilderness that Nabal was shearing his sheep?
 A. David
 Q. Where was David when he heard Nabal was shearing his sheep?
 A. in the wilderness
-Q. What was Nabal doing when David heard about him?
-A. shearing his sheep
+Q. What did David hear in the wilderness about Nabal?
+A. that he was shearing his sheep
 
 25:5
 SitQ. Who to whom, “Go up to Carmel, and go to Nabal and greet him in my name.”
 A. David to the young men.
-Q. How many young men did David send to Nabal?
-A. ten young men
+Q. Who sent ten young men?
+A. David
+Q. How many young men did David send?
+A. ten
 Q. Where were David's young men to go up?
 A. Carmel
 Q. Whom were David's young men to greet?
@@ -68,50 +84,64 @@ A. David's
 25:6
 SitQ. Who to whom, “And thus you shall greet him: ‘Peace be to you, and peace be to your house, and peace be to all that you have. I hear that you have shearers. Now your shepherds have been with us, and we did them no harm, and they missed nothing all the time they were in Carmel. Ask your young men, and they will tell you. Therefore let my young men find favor in your eyes, for we come on a feast day. Please give whatever you have at hand to your servants and to your son David.’”
 A. David to the young men.
-Q. What did David's greeting wish for Nabal, his house, and all that he had?
-A. Peace
-Q. Besides Nabal himself, to what two things did David's greeting extend peace?
-A. your house, and all that you have
-FQ. What can greet him also mean?
+SitQ. Who to whom, “Peace be to you, and peace be to your house, and peace be to all that you have.”
+A. David's young men to Nabal.
+Q. What did David say should be to Nabal, to his house, and to all that he had?
+A. peace
+Q. Besides Nabal, to what two things did David say peace should be?
+A. Nabal's house and all that Nabal has
+FQ. What can “greet him” also mean?
 A. shall say to him who lives
-FQ. What can shall say to him who lives also mean?
+FQ. What can “shall say to him who lives” also mean?
 A. greet him
 
 25:7
-Q. Who had been with David and his men without suffering harm?
-A. Nabal's shepherds
-Q. How much had Nabal's shepherds missed while they were in Carmel with David and his men?
-A. nothing
-Q. Where had Nabal's shepherds been with David and his men?
-A. Carmel
-
-25:8
-Q. Whom could Nabal ask to confirm David's account about the shepherds?
-A. Nabal's young men
-Q. What kind of day was it when David's young men came to Nabal?
-A. a feast day
-Q. Why did David ask that his young men find favor in Nabal's eyes?
-A. for we come on a feast day
-Q. What was Nabal asked to give David and the young men?
-A. whatever you have at hand
-
-25:9
-SitQ. Who to whom, “Peace be to you, and peace be to your house, and peace be to all that you have.”
-A. David's young men to Nabal.
 SitQ. Who to whom, “I hear that you have shearers.”
 A. David's young men to Nabal.
 SitQ. Who to whom, “Now your shepherds have been with us, and we did them no harm, and they missed nothing all the time they were in Carmel.”
 A. David's young men to Nabal.
+Q. Who did David say had been with him and his men?
+A. Nabal's shepherds
+Q. What did David say he heard that Nabal had?
+A. shearers
+Q. What harm did David say he and his men did to Nabal's shepherds?
+A. no harm
+Q. What did David say Nabal's shepherds missed while they were in Carmel?
+A. nothing
+Q. Where did David say Nabal's shepherds missed nothing?
+A. Carmel
+
+25:8
 SitQ. Who to whom, “Ask your young men, and they will tell you.”
 A. David's young men to Nabal.
 SitQ. Who to whom, “Therefore let my young men find favor in your eyes, for we come on a feast day.”
 A. David's young men to Nabal.
 SitQ. Who to whom, “Please give whatever you have at hand to your servants and to your son David.”
 A. David's young men to Nabal.
-Q. In whose name did the young men deliver their message to Nabal?
+Q. Whom did David say Nabal should ask?
+A. Nabal's young men
+Q. What did David say Nabal's young men would do?
+A. tell Nabal
+Q. Who did David say should find favor in Nabal's eyes?
+A. David's young men
+Q. In whose eyes did David ask his young men to find favor?
+A. Nabal's
+Q. Why did David ask that his young men find favor in Nabal's eyes?
+A. because David's young men come on a feast day
+Q. On what kind of day did David say his young men came?
+A. a feast day
+Q. What did David ask Nabal to give?
+A. whatever Nabal has at hand
+Q. To whom did David ask Nabal to give whatever Nabal had at hand?
+A. David's servants and David
+
+25:9
+Q. Who spoke to Nabal in the name of David?
+A. David's young men
+Q. In whose name did David's young men speak to Nabal?
 A. David
-Q. What did David's young men do after delivering the message to Nabal?
-A. they waited
+Q. What did David's young men do after they said David's words to Nabal?
+A. waited
 
 25:10
 SitQ. Who to whom, “Who is David?”
@@ -120,62 +150,86 @@ SitQ. Who to whom, “Who is the son of Jesse?”
 A. Nabal to David's servants.
 SitQ. Who to whom, “There are many servants these days who are breaking away from their masters.”
 A. Nabal to David's servants.
-Q. What were many servants doing, according to Nabal?
+Q. Who answered David's servants?
+A. Nabal
+Q. Whom did Nabal answer?
+A. David's servants
+Q. What did Nabal say many servants were doing these days?
 A. breaking away from their masters
+Q. From whom did Nabal say many servants were breaking away?
+A. their masters
+Q. When did Nabal say many servants were breaking away from their masters?
+A. these days
 
 25:11
 SitQ. Who to whom, “Shall I take my bread and my water and my meat that I have killed for my shearers and give it to men who come from I do not know where?”
 A. Nabal to David's servants.
-Q. What three provisions did Nabal refuse to share with David's men?
-A. my bread and my water and my meat
-Q. For whom had Nabal killed his meat?
-A. my shearers
+Q. What three things did Nabal speak of taking and giving to men who come from he did not know where?
+A. his bread and his water and his meat
+Q. To whom did Nabal speak of giving his bread and his water and his meat?
+A. men who come from he did not know where
+Q. For whom had Nabal killed meat?
+A. his shearers
+Q. What had Nabal killed for his shearers?
+A. meat
 
 25:12
-Q. Who turned away and came back to David after Nabal's response?
-A. David’s young men
-Q. To whom did the young men return after Nabal's response?
+Q. Who turned away, came back, and told David what Nabal had said?
+A. David's young men
+Q. To whom did David's young men come back?
 A. David
 
 25:13
 SitQ. Who to whom, “Every man strap on his sword!”
 A. David to his men.
-Q. What did every man strap on at David's command?
+Q. What did David say every man should strap on?
 A. his sword
-Q. Who also strapped on his sword along with his men?
+Q. Who also strapped on his sword?
 A. David
+Q. Who besides David strapped on his sword?
+A. every man of David's men
 Q. About how many men went up after David?
-A. about four hundred men
+A. about four hundred
+Q. Whom did about four hundred men go up after?
+A. David
 Q. How many men remained with the baggage?
 A. two hundred
-Q. With what did the two hundred men remain?
+Q. With what did two hundred men remain?
 A. the baggage
 
 25:14
 SitQ. Who to whom, “Behold, David sent messengers out of the wilderness to greet our master, and he railed at them.”
-A. one of the young men to Abigail.
-Q. Who was Nabal's wife who learned of his response from one of the young men?
-A. Abigail
-Q. From where had David sent messengers to greet Nabal?
+A. one of Nabal's young men to Abigail.
+Q. Whose wife was Abigail?
+A. Nabal's
+Q. Who sent messengers out of the wilderness to greet Nabal?
+A. David
+Q. From where did David send messengers to greet Nabal?
 A. out of the wilderness
-Q. Who railed at David's messengers?
-A. Nabal
+Q. Whom did David send out of the wilderness to greet Nabal?
+A. messengers
+Q. What did one of the young men say Nabal did to David's messengers?
+A. railed at them
 
 25:15
 SitQ. Who to whom, “Yet the men were very good to us, and we suffered no harm, and we did not miss anything when we were in the fields, as long as we went with them.”
-A. one of the young men to Abigail.
-Q. How had David's men treated Nabal's young men?
-A. very good to us
-Q. What harm had Nabal's young men suffered while with David's men?
+A. one of Nabal's young men to Abigail.
+Q. How were David's men to Nabal's young men?
+A. very good
+Q. What harm did Nabal's young men suffer?
 A. no harm
-Q. How much had Nabal's young men missed while in the fields with David's men?
-A. we did not miss anything
+Q. What did Nabal's young men miss while they were in the fields with David's men?
+A. nothing
+Q. Where were Nabal's young men when they went with David's men?
+A. in the fields
 
 25:16
 SitQ. Who to whom, “They were a wall to us both by night and by day, all the while we were with them keeping the sheep.”
-A. one of the young men to Abigail.
-Q. To what were David's men compared in their protection of Nabal's young men?
+A. one of Nabal's young men to Abigail.
+Q. What were David's men to Nabal's young men?
 A. a wall
+Q. Who were a wall to Nabal's young men by night and by day?
+A. David's men
 Q. At what two times were David's men a wall to Nabal's young men?
 A. by night and by day
 Q. What were Nabal's young men keeping while with David's men?
@@ -183,28 +237,38 @@ A. the sheep
 
 25:17
 SitQ. Who to whom, “Now therefore know this and consider what you should do, for harm is determined against our master and against all his house, and he is such a worthless man that one cannot speak to him.”
-A. one of the young men to Abigail.
-Q. Against whom was harm determined, according to the young man's warning?
-A. our master and against all his house
-Q. Why could one not speak to Nabal, according to the young man?
-A. he is such a worthless man
+A. one of Nabal's young men to Abigail.
+Q. Against whom did one of the young men say harm was determined?
+A. Nabal and all his house
+Q. What did one of the young men say was determined against Nabal and all his house?
+A. harm
+Q. What did one of the young men tell Abigail to consider?
+A. what Abigail should do
+Q. Why did one of the young men say one cannot speak to Nabal?
+A. because Nabal is such a worthless man
 
 25:18
-Q. Who made haste and gathered provisions after hearing the young man's warning?
+Q. Who made haste and laid two hundred loaves on donkeys?
 A. Abigail
+Q. What six things did Abigail take and lay on donkeys?
+A. two hundred loaves, two skins of wine, five sheep already prepared, five seahs of parched grain, a hundred clusters of raisins, and two hundred cakes of figs
 Q. How many loaves did Abigail take?
-A. two hundred loaves
+A. two hundred
 Q. How many skins of wine did Abigail take?
-A. two skins
-Q. How many sheep did Abigail take?
-A. five sheep already prepared
+A. two
+Q. What did Abigail take two skins of?
+A. wine
+Q. How many sheep, already prepared, did Abigail take?
+A. five
 Q. How much parched grain did Abigail take?
 A. five seahs
+Q. What did Abigail take five seahs of?
+A. parched grain
 Q. How many clusters of raisins did Abigail take?
-A. a hundred clusters
+A. a hundred
 Q. How many cakes of figs did Abigail take?
-A. two hundred cakes
-Q. On what did Abigail lay the provisions?
+A. two hundred
+Q. On what did Abigail lay all she took?
 A. donkeys
 FQ. About how many quarts was a seah?
 A. 7.7 quarts
@@ -215,8 +279,12 @@ A. 7.3 liters
 SitQ. Who to whom, “Go on before me; behold, I come after you.”
 A. Abigail to her young men.
 Q. Who was to go on before Abigail?
+A. Abigail's young men
+Q. What did Abigail tell her young men to do?
+A. go on before her
+Q. Whom did Abigail say she would come after?
 A. her young men
-Q. Whom did Abigail not tell about her journey?
+Q. Whom did Abigail not tell?
 A. her husband Nabal
 
 25:20
@@ -232,27 +300,37 @@ A. David and his men
 25:21
 SitQ. Who said it, “Surely in vain have I guarded all that this fellow has in the wilderness, so that nothing was missed of all that belonged to him, and he has returned me evil for good.”
 A. David.
-Q. What had David guarded for Nabal in the wilderness?
-A. all that this fellow has
-Q. How much of Nabal's property had been missed under David's protection?
+Q. What did David say he had guarded in vain in the wilderness?
+A. all that Nabal has
+Q. What did David say was missed of all that belonged to Nabal?
 A. nothing
-Q. What had Nabal returned David for good?
+Q. What did David say Nabal had returned to him for good?
 A. evil
+Q. Who did David say had returned him evil for good?
+A. Nabal
 
 25:22
 SitQ. Who said it, “God do so to the enemies of David and more also, if by morning I leave so much as one male of all who belong to him.”
 A. David.
-Q. By what time did David threaten to leave none of Nabal's males alive?
+Q. To whom did David say God should do so and more also, if David left so much as one male by morning?
+A. the enemies of David
+Q. Of whom did David say he would not leave so much as one male by morning?
+A. all who belong to Nabal
+Q. By what time did David say he would not leave so much as one male of all who belong to Nabal?
 A. by morning
-Q. How many males belonging to Nabal did David threaten to leave alive by morning?
-A. not so much as one male
+Q. How many males of all who belong to Nabal did David say he would leave by morning?
+A. not so much as one
 
 25:23
 Q. Who hurried and got down from the donkey when she saw David?
 A. Abigail
+Q. From what did Abigail get down?
+A. the donkey
 Q. Before whom did Abigail fall on her face?
 A. David
-Q. To what did Abigail bow after getting down from the donkey?
+Q. How did Abigail fall before David?
+A. on her face
+Q. To what did Abigail bow?
 A. the ground
 
 25:24
@@ -262,8 +340,14 @@ SitQ. Who to whom, “Please let your servant speak in your ears, and hear the w
 A. Abigail to David.
 Q. At whose feet did Abigail fall?
 A. David's
-Q. Upon whom alone did Abigail ask that the guilt be placed?
+Q. Upon whom alone did Abigail say the guilt should be?
 A. Abigail
+Q. What did Abigail say should be on her alone?
+A. the guilt
+Q. What did Abigail ask David to let her do?
+A. speak in his ears
+Q. What did Abigail ask David to hear?
+A. her words
 
 25:25
 SitQ. Who to whom, “Let not my lord regard this worthless fellow, Nabal, for as his name is, so is he.”
@@ -272,32 +356,40 @@ SitQ. Who to whom, “Nabal is his name, and folly is with him.”
 A. Abigail to David.
 SitQ. Who to whom, “But I your servant did not see the young men of my lord, whom you sent.”
 A. Abigail to David.
-Q. What was with Nabal, according to Abigail?
+Q. What did Abigail say was with Nabal?
 A. folly
-Q. Who had not seen the young men David sent?
-A. Abigail
-FQ. What does Nabal mean?
+Q. Whom did Abigail ask David not to regard?
+A. Nabal
+Q. What kind of fellow did Abigail ask David not to regard?
+A. a worthless fellow
+Q. Whom did Abigail say she had not seen?
+A. the young men whom David sent
+Q. Whose young men did Abigail say she had not seen?
+A. David's
+FQ. What does “Nabal” mean?
 A. fool
-FQ. What name means fool?
+FQ. What name means “fool”?
 A. Nabal
 
 25:26
 SitQ. Who to whom, “Now then, my lord, as the Lord lives, and as your soul lives, because the Lord has restrained you from bloodguilt and from saving with your own hand, now then let your enemies and those who seek to do evil to my lord be as Nabal.”
 A. Abigail to David.
-Q. Who had restrained David from bloodguilt and from saving with his own hand?
-A. the Lord
-Q. From what two things had the Lord restrained David, according to Abigail?
-A. bloodguilt and from saving with your own hand
-Q. Like whom did Abigail wish David's enemies to be?
+Q. Who did Abigail say had restrained David from bloodguilt and from saving with his own hand?
+A. God
+Q. From what two things did Abigail say God had restrained David?
+A. bloodguilt and saving with his own hand
+Q. Who did Abigail say should be as Nabal?
+A. David's enemies and those who seek to do evil to David
+Q. As whom did Abigail say David's enemies should be?
 A. Nabal
 
 25:27
 SitQ. Who to whom, “And now let this present that your servant has brought to my lord be given to the young men who follow my lord.”
 A. Abigail to David.
-Q. To whom was Abigail's present to be given?
-A. the young men who follow my lord
-Q. Who had brought the present for David's young men?
-A. Abigail
+Q. To whom did Abigail say the present she had brought to David should be given?
+A. the young men who follow David
+Q. What did Abigail say should be given to the young men who follow David?
+A. the present she had brought to David
 
 25:28
 SitQ. Who to whom, “Please forgive the trespass of your servant.”
@@ -305,112 +397,150 @@ A. Abigail to David.
 SitQ. Who to whom, “For the Lord will certainly make my lord a sure house, because my lord is fighting the battles of the Lord, and evil shall not be found in you so long as you live.”
 A. Abigail to David.
 Q. What did Abigail ask David to forgive?
-A. the trespass of your servant
-Q. What would the Lord certainly make David, according to Abigail?
+A. her trespass
+Q. Who did Abigail say would certainly make David a sure house?
+A. God
+Q. What did Abigail say God would certainly make David?
 A. a sure house
-Q. Why would the Lord make David a sure house, according to Abigail?
-A. because my lord is fighting the battles of the Lord
-Q. Whose battles was David fighting?
-A. the Lord's
-Q. What would not be found in David so long as he lived, according to Abigail?
+Q. Why did Abigail say God would make David a sure house?
+A. because David is fighting the battles of God
+Q. Whose battles did Abigail say David was fighting?
+A. God's
+Q. What did Abigail say would not be found in David so long as he lived?
 A. evil
+Q. For how long did Abigail say evil would not be found in David?
+A. so long as he lives
 
 25:29
 SitQ. Who to whom, “If men rise up to pursue you and to seek your life, the life of my lord shall be bound in the bundle of the living in the care of the Lord your God.”
 A. Abigail to David.
 SitQ. Who to whom, “And the lives of your enemies he shall sling out as from the hollow of a sling.”
 A. Abigail to David.
+Q. What did Abigail say would be bound in the bundle of the living?
+A. David's life
 Q. In what would David's life be bound if men rose up to pursue him?
 A. the bundle of the living
 Q. In whose care would David's life be bound in the bundle of the living?
-A. the Lord your God
-Q. As from what would the Lord sling out the lives of David's enemies?
+A. God's
+Q. Who did Abigail say would sling out the lives of David's enemies?
+A. God
+Q. As from what would God sling out the lives of David's enemies?
 A. the hollow of a sling
+Q. Whose lives did Abigail say God would sling out?
+A. David's enemies
+Q. What two things did Abigail say men might rise up to do to David?
+A. pursue him and seek his life
 
 25:30
 SitQ. Who to whom, “And when the Lord has done to my lord according to all the good that he has spoken concerning you and has appointed you prince over Israel, my lord shall have no cause of grief or pangs of conscience for having shed blood without cause or for my lord working salvation himself.”
 A. Abigail to David.
-Q. What position over Israel did Abigail anticipate the Lord appointing David to?
+Q. What did Abigail say God had spoken concerning David?
+A. all the good
+Q. What did Abigail say God would have appointed David over Israel?
 A. prince
-Q. Over what people would David be appointed prince?
+Q. Over whom did Abigail say God would have appointed David prince?
 A. Israel
-FQ. What can prince also mean?
+Q. Whom did Abigail say God would have appointed prince over Israel?
+A. David
+FQ. What can “prince” also mean?
 A. leader
-FQ. What can leader also mean?
+FQ. What can “leader” also mean?
 A. prince
 
 25:31
 SitQ. Who to whom, “And when the Lord has dealt well with my lord, then remember your servant.”
 A. Abigail to David.
-Q. What two burdens did Abigail seek to keep David from having?
+Q. What did Abigail say David would have no cause of?
 A. grief or pangs of conscience
-Q. What two actions could have caused David grief or pangs of conscience?
-A. having shed blood without cause or for my lord working salvation himself
-Q. Whom was David to remember when the Lord dealt well with him?
+Q. For what two things did Abigail say David would have no cause of grief or pangs of conscience?
+A. having shed blood without cause or working salvation himself
+Q. Whom did Abigail ask David to remember?
 A. Abigail
+Q. When did Abigail ask David to remember her?
+A. when God has dealt well with him
 
 25:32
 SitQ. Who to whom, “Blessed be the Lord, the God of Israel, who sent you this day to meet me!”
 A. David to Abigail.
-Q. Who had sent Abigail that day to meet David?
-A. the Lord, the God of Israel
-Q. Whom had God sent Abigail to meet?
-A. David
+Q. Who did David say had sent Abigail that day to meet him?
+A. God
+Q. Whom did David say God had sent to meet him?
+A. Abigail
+Q. Of what people did David say God is the God?
+A. Israel
+Q. Who did David say should be blessed?
+A. God
+Q. On what day did David say God had sent Abigail to meet him?
+A. this day
 
 25:33
 SitQ. Who to whom, “Blessed be your discretion, and blessed be you, who have kept me this day from bloodguilt and from working salvation with my own hand!”
 A. David to Abigail.
-Q. What quality of Abigail did David bless?
-A. your discretion
-Q. From what two things had Abigail kept David that day?
-A. bloodguilt and from working salvation with my own hand
-Q. Who had kept David from bloodguilt and working salvation with his own hand?
+Q. Whose discretion did David say should be blessed?
+A. Abigail's
+Q. From what two things did David say Abigail had kept him that day?
+A. bloodguilt and working salvation with his own hand
+Q. Who did David say had kept him from bloodguilt and from working salvation with his own hand?
 A. Abigail
 
 25:34
 SitQ. Who to whom, “For as surely as the Lord, the God of Israel, lives, who has restrained me from hurting you, unless you had hurried and come to meet me, truly by morning there had not been left to Nabal so much as one male.”
 A. David to Abigail.
-Q. Who had restrained David from hurting Abigail?
-A. the Lord, the God of Israel
-Q. What would have been left to Nabal by morning if Abigail had not hurried to meet David?
-A. not so much as one male
+Q. Who did David say had restrained him from hurting Abigail?
+A. God
+Q. How many males did David say would have been left to Nabal by morning unless Abigail had hurried and come to meet him?
+A. not so much as one
+Q. By when did David say not so much as one male would have been left to Nabal?
+A. by morning
 
 25:35
 SitQ. Who to whom, “Go up in peace to your house.”
 A. David to Abigail.
 SitQ. Who to whom, “See, I have obeyed your voice, and I have granted your petition.”
 A. David to Abigail.
+Q. Who received from Abigail's hand what she had brought him?
+A. David
 Q. What did David receive from Abigail's hand?
-A. what she had brought him
-Q. Where was Abigail to go up in peace?
-A. to your house
-Q. Whose voice had David obeyed and whose petition had he granted?
+A. what Abigail had brought him
+Q. Where did David tell Abigail to go up in peace?
+A. to her house
+Q. How did David tell Abigail to go up to her house?
+A. in peace
+Q. Whose voice did David say he had obeyed?
+A. Abigail's
+Q. Whose petition did David say he had granted?
 A. Abigail's
 
 25:36
-Q. Who was holding a feast in his house when Abigail returned?
+Q. Who was holding a feast in his house when Abigail came to him?
 A. Nabal
-Q. Like whose feast was Nabal's feast?
+Q. Nabal's feast in his house was like what?
 A. the feast of a king
 Q. Why was Nabal's heart merry within him?
-A. for he was very drunk
+A. because he was very drunk
 Q. Until when did Abigail tell Nabal nothing at all?
 A. until the morning light
+Q. To whom did Abigail come?
+A. Nabal
+Q. Who told Nabal nothing at all until the morning light?
+A. Abigail
 
 25:37
-Q. When did Abigail tell Nabal what had happened?
-A. In the morning, when the wine had gone out of Nabal
-Q. What happened to Nabal's heart after his wife told him these things?
-A. his heart died within him
-Q. Like what did Nabal become after hearing his wife's account?
+Q. Who told Nabal in the morning, when the wine had gone out of him?
+A. Abigail
+Q. What had gone out of Nabal in the morning?
+A. the wine
+Q. What died within Nabal when his wife told him?
+A. his heart
+Q. When his heart died within him, Nabal became as what?
 A. a stone
 
 25:38
-Q. About how long afterward did the Lord strike Nabal?
-A. about ten days later
+Q. About how many days later did God strike Nabal?
+A. about ten
 Q. Who struck Nabal so that he died?
-A. the Lord
-Q. Who died after the Lord struck him?
+A. God
+Q. Who died after God struck him?
 A. Nabal
 
 25:39
@@ -418,55 +548,75 @@ SitQ. Who said it, “Blessed be the Lord who has avenged the insult I received 
 A. David.
 SitQ. Who said it, “The Lord has returned the evil of Nabal on his own head.”
 A. David.
-Q. Who had avenged the insult David received at Nabal's hand?
-A. the Lord
-Q. From what had the Lord kept David back?
+Q. What did David hear about Nabal?
+A. that Nabal was dead
+Q. Who did David say had avenged the insult he received at the hand of Nabal?
+A. God
+Q. What did David say God had avenged?
+A. the insult David received at the hand of Nabal
+Q. From what did David say God had kept him back?
 A. wrongdoing
-Q. On whose head had the Lord returned Nabal's evil?
-A. his own head
-Q. Whom did David seek to take as his wife after Nabal died?
+Q. On whose head did David say God had returned the evil of Nabal?
+A. Nabal's own head
+Q. What did David say God had returned on Nabal's own head?
+A. the evil of Nabal
+Q. Whom did David send and speak to about becoming his wife?
 A. Abigail
+Q. Who sent and spoke to Abigail, to take her as his wife?
+A. David
 
 25:40
 SitQ. Who to whom, “David has sent us to you to take you to him as his wife.”
 A. the servants of David to Abigail.
+Q. Who came to Abigail at Carmel?
+A. the servants of David
 Q. Where did David's servants come to Abigail?
 A. Carmel
-Q. Why had David sent his servants to Abigail?
-A. to take you to him as his wife
+Q. Why did David's servants say David had sent them to Abigail?
+A. to take Abigail to David as his wife
 
 25:41
 SitQ. Who to whom, “Behold, your handmaid is a servant to wash the feet of the servants of my lord.”
 A. Abigail to the servants of David.
-Q. How did Abigail bow before David's servants?
+Q. Who rose and bowed with her face to the ground?
+A. Abigail
+Q. How did Abigail bow?
 A. with her face to the ground
-Q. What service did Abigail offer for David's servants?
-A. to wash the feet of the servants of my lord
+Q. What did Abigail say she was a servant to do?
+A. to wash the feet of David's servants
 
 25:42
-Q. What did Abigail mount when she hurried to follow David's messengers?
+Q. What did Abigail mount when she hurried and rose?
 A. a donkey
+Q. Who attended Abigail?
+A. her five young women
 Q. How many young women attended Abigail?
-A. five young women
-Q. Whom did Abigail follow after mounting a donkey?
+A. five
+Q. Whom did Abigail follow?
 A. the messengers of David
 Q. Whose wife did Abigail become?
 A. David's
+Q. Who became David's wife?
+A. Abigail
 
 25:43
-Q. Whom did David also take as a wife besides Abigail?
+Q. Whom did David also take besides Abigail?
 A. Ahinoam of Jezreel
+Q. Who also took Ahinoam of Jezreel?
+A. David
 Q. Of what place was Ahinoam?
 A. Jezreel
 Q. What two women became David's wives?
 A. Abigail and Ahinoam of Jezreel
 
 25:44
-Q. Which daughter of Saul was David's wife?
+Q. Who was Saul's daughter, David's wife?
 A. Michal
-Q. To whom had Saul given Michal, David's wife?
+Q. Who had given Michal to Palti the son of Laish?
+A. Saul
+Q. To whom had Saul given Michal?
 A. Palti the son of Laish
 Q. Who was Palti's father?
 A. Laish
-Q. With what place was Palti the son of Laish identified?
+Q. Of what place was Palti the son of Laish?
 A. Gallim

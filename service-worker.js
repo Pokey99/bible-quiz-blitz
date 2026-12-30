@@ -1,10 +1,19 @@
-const CACHE_NAME = 'bible-quiz-blitz-v6';
+const CACHE_NAME = 'bible-quiz-blitz-v16';
 const APP_FILES = [
   './',
   './index.html',
   './quiz.css',
   './app.js',
   './question-files.json',
+  './keywords/2027.json',
+  './keywords/2027/original/week-1.html',
+  './keywords/2027/original/week-2.html',
+  './keywords/2027/original/week-3.html',
+  './keywords/2027/original/week-4.html',
+  './keywords/2027/original/week-5.html',
+  './keywords/2027/original/week-6.html',
+  './keywords/2027/original/week-7.html',
+  './keywords/2027/original/week-8.html',
   './manifest.webmanifest',
   './icon.svg',
 ];
